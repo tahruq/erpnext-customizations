@@ -1,0 +1,49 @@
+[
+  {
+    "custom": 1,
+    "doctype": "Module Def",
+    "module_name": "Custom Workspaces",
+    "name": "Custom Workspaces"
+  },
+  {
+    "custom": 1,
+    "doctype": "Module Def",
+    "module_name": "Purchase Invoice",
+    "name": "Purchase Invoice"
+  },
+  {
+    "app_name": "erpnext",
+    "custom": 1,
+    "doctype": "Module Def",
+    "module_name": "Quotations",
+    "name": "Quotations"
+  },
+  {
+    "app_name": "erpnext",
+    "custom": 1,
+    "doctype": "Module Def",
+    "module_name": "Sales Return",
+    "name": "Sales Return"
+  },
+  {
+    "app_name": "erpnext",
+    "custom": 1,
+    "doctype": "Module Def",
+    "module_name": "Sales User",
+    "name": "Sales User"
+  },
+  {
+    "app_name": "erpnext",
+    "custom": 1,
+    "doctype": "Module Def",
+    "module_name": "Sales Viewer",
+    "name": "Sales Viewer"
+  },
+  {
+    "app_name": "erpnext",
+    "custom": 1,
+    "doctype": "Module Def",
+    "module_name": "Store Keeper",
+    "name": "Store Keeper"
+  }
+]

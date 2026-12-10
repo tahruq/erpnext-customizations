@@ -13,8 +13,8 @@ MODULE = "ERPNext Customizations"
 RECORD_TYPES = (
     "Module Def", "Role", "Role Profile", "Module Profile",
     "DocType", "Custom Field", "Property Setter", "Custom DocPerm",
-    "Custom Role", "Workflow State", "Workflow Action Master", "Workflow",
-    "Print Format", "Letter Head", "Report", "Page",
+    "Workflow State", "Workflow Action Master", "Workflow",
+    "Print Format", "Letter Head", "Report", "Page", "Custom Role",
     "Workspace", "Workspace Sidebar", "Desktop Icon",
     "Client Script", "Server Script",
 )
@@ -29,7 +29,8 @@ CHILD_KEYS = {"name", "parent", "parenttype", "parentfield", "doctype"}
 def clean(document, child=False):
     ignored = IGNORED | CHILD_KEYS if child else IGNORED
     return {
-        field: [clean(row, child=True) for row in value] if isinstance(value, list) else value
+        field: [clean(row, child=True) if isinstance(row, dict) else row for row in value]
+        if isinstance(value, list) else value
         for field, value in document.items()
         if field not in ignored
     }
@@ -58,6 +59,7 @@ def capture_site(site, sites_path):
     frappe.init(site=site, sites_path=sites_path)
     frappe.connect(set_admin_as_user=False)
     try:
+        frappe.db.sql("START TRANSACTION READ ONLY")
         return capture()
     finally:
         frappe.db.rollback()
@@ -103,6 +105,7 @@ def package(source, baseline, selection, destination):
         raise FileExistsError(destination)
 
     fixtures = defaultdict(list)
+    permissions = defaultdict(list)
     doctypes = {}
     for key in sorted(selected):
         doctype, name = key
@@ -115,7 +118,14 @@ def package(source, baseline, selection, destination):
             slug = name.lower().replace(" ", "_").replace("-", "_")
             if not slug.isidentifier() or slug in doctypes:
                 raise ValueError(f"Invalid or duplicate DocType module path: {name}")
-            doctypes[slug] = {**document, "custom": 0, "module": MODULE}
+            doctypes[slug] = {
+                **document,
+                "custom": 0,
+                "module": MODULE,
+                "field_order": [field["fieldname"] for field in document["fields"]],
+            }
+        elif doctype == "Custom DocPerm":
+            permissions[document["parent"]].append(document)
         else:
             fixtures[doctype].append(document)
 
@@ -124,7 +134,7 @@ def package(source, baseline, selection, destination):
         output = root / APP.name
         copytree(
             APP, output,
-            ignore=lambda _, names: {"__pycache__", "fixtures", "package_manifest.json"} & set(names),
+            ignore=lambda _, names: {"__pycache__", "doctype", "custom", "fixtures", "package_manifest.json"} & set(names),
         )
         for name in (".gitignore", "README.md", "builds.json", "pyproject.toml"):
             copy2(APP.parent / name, root / name)
@@ -141,6 +151,23 @@ def package(source, baseline, selection, destination):
         for order, doctype in enumerate(RECORD_TYPES, start=1):
             if doctype in fixtures:
                 dump(output / "fixtures" / f"{order:02d}_{doctype.lower().replace(' ', '_')}.json", fixtures[doctype])
+        for parent, records in permissions.items():
+            expected = {key for key, doc in source.items() if key[0] == "Custom DocPerm" and doc["parent"] == parent}
+            if not expected <= selected:
+                raise ValueError(f"Select the complete permission set for {parent}")
+            slug = parent.lower().replace(" ", "_").replace("-", "_")
+            if not slug.isidentifier():
+                raise ValueError(f"Invalid permission module path: {parent}")
+            dump(
+                output / APP.name / "custom" / (slug + ".json"),
+                {
+                    "doctype": parent,
+                    "sync_on_migrate": 1,
+                    "custom_fields": [],
+                    "property_setters": [],
+                    "custom_perms": records,
+                },
+            )
         dump(output / "package_manifest.json", {"records": sorted([list(key) for key in selected])})
         root.rename(destination)
 
@@ -149,8 +176,10 @@ def check_install():
     import frappe
 
     manifest = APP / "package_manifest.json"
-    if not manifest.is_file() or not load(manifest).get("records"):
+    if not manifest.is_file() or not (records := load(manifest).get("records")):
         frappe.throw("Generate the reviewed ERPNext customization package before installing.")
+    elif any(doctype == "Server Script" for doctype, _ in records) and not frappe.conf.get("server_script_enabled"):
+        frappe.throw("Enable Frappe Server Scripts on the target Bench before installing ERPNext Customizations.")
 
 
 def main():

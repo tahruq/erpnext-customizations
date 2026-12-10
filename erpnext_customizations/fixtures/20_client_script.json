@@ -1,0 +1,26 @@
+[
+  {
+    "doctype": "Client Script",
+    "dt": "Petty Cash Entry",
+    "enabled": 1,
+    "name": "Petty Cash Entry to Auto Total",
+    "script": "frappe.ui.form.on('Petty Cash Entry', {\r\n    refresh: function(frm) {\r\n        calculate_total(frm);\r\n    }\r\n});\r\n\r\nfrappe.ui.form.on('Petty Cash Entry Item', {\r\n    amount: function(frm, cdt, cdn) {\r\n        calculate_total(frm);\r\n    },\r\n    \r\n    // This will trigger when any row is added or removed\r\n    petty_cash_entry_item_remove: function(frm) {\r\n        calculate_total(frm);\r\n    }\r\n});\r\n\r\nfunction calculate_total(frm) {\r\n    let total = 0;\r\n    \r\n    // Get all rows directly using frappe.model\r\n    let rows = frappe.model.get_doc(frm.doc.doctype, frm.doc.name).petty_cash_entry_item || [];\r\n    \r\n    rows.forEach(function(row) {\r\n        if (row.amount) {\r\n            total = total + row.amount;\r\n        }\r\n    });\r\n    \r\n    frm.set_value('amount', total);\r\n    frm.refresh_field('amount');\r\n}",
+    "view": "Form"
+  },
+  {
+    "doctype": "Client Script",
+    "dt": "Purchase Invoice",
+    "enabled": 1,
+    "name": "Purchase Invoice - Auto Update Stock by Supplier Group",
+    "script": "frappe.ui.form.on('Purchase Invoice', {\n    supplier: async function(frm) {\n        if (!frm.doc.supplier) {\n            frm.set_value('update_stock', 0);\n            return;\n        }\n\n        const supplier_group = await frappe.db.get_value(\n            'Supplier',\n            frm.doc.supplier,\n            'supplier_group'\n        );\n\n        const group = supplier_group.message.supplier_group;\n\n        if (group === 'Local Goods' || group === 'Import Goods') {\n            frm.set_value('update_stock', 1);\n        } else {\n            frm.set_value('update_stock', 0);\n        }\n    }\n});",
+    "view": "Form"
+  },
+  {
+    "doctype": "Client Script",
+    "dt": "Sales Invoice",
+    "enabled": 1,
+    "name": "Sales Naming Series Control",
+    "script": "frappe.ui.form.on('Sales Invoice', {\n    is_return: function(frm) {\n        if (frm.doc.is_return) {\n            frm.set_value('naming_series', 'RETURN-.YY.-.####');\n        } else if (!frm.doc.posa_pos_opening_shift) {\n            frm.set_value('naming_series', 'DESK-.YY.-.#####');\n        }\n    },\n\n    validate: function(frm) {\n        if (frm.doc.is_return) {\n            if (frm.doc.naming_series !== 'RETURN-.YY.-.####') {\n                frappe.throw('Sales Returns must use RETURN-.YY.-.####');\n            }\n        } else if (frm.doc.posa_pos_opening_shift) {\n            if (frm.doc.naming_series !== 'POS -.YY.-.#####') {\n                frappe.throw('POS Awesome invoices must use POS-.YY.-.#####');\n            }\n        } else {\n            if (frm.doc.naming_series !== 'DESK-.YY.-.#####') {\n                frappe.throw('Desk invoices must use DESK-.YY.-.#####');\n            }\n        }\n    }\n});",
+    "view": "Form"
+  }
+]

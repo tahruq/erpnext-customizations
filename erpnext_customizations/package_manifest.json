@@ -1,0 +1,4316 @@
+{
+  "records": [
+    [
+      "Client Script",
+      "Petty Cash Entry to Auto Total"
+    ],
+    [
+      "Client Script",
+      "Purchase Invoice - Auto Update Stock by Supplier Group"
+    ],
+    [
+      "Client Script",
+      "Sales Naming Series Control"
+    ],
+    [
+      "Custom DocPerm",
+      "0rqd1ld8ip"
+    ],
+    [
+      "Custom DocPerm",
+      "11b5t4cgdm"
+    ],
+    [
+      "Custom DocPerm",
+      "159si4pscv"
+    ],
+    [
+      "Custom DocPerm",
+      "1aj54i4upg"
+    ],
+    [
+      "Custom DocPerm",
+      "1hhslmforr"
+    ],
+    [
+      "Custom DocPerm",
+      "1mu02hq2fl"
+    ],
+    [
+      "Custom DocPerm",
+      "1qcurkjgq0"
+    ],
+    [
+      "Custom DocPerm",
+      "1s2fncg3sd"
+    ],
+    [
+      "Custom DocPerm",
+      "1uh07rconi"
+    ],
+    [
+      "Custom DocPerm",
+      "22okdqjogt"
+    ],
+    [
+      "Custom DocPerm",
+      "26mdfl24iv"
+    ],
+    [
+      "Custom DocPerm",
+      "29nakst0ut"
+    ],
+    [
+      "Custom DocPerm",
+      "2dpmjspnii"
+    ],
+    [
+      "Custom DocPerm",
+      "2f6viq93fh"
+    ],
+    [
+      "Custom DocPerm",
+      "2on9l6kegl"
+    ],
+    [
+      "Custom DocPerm",
+      "2rja4v7nuq"
+    ],
+    [
+      "Custom DocPerm",
+      "2us8839oua"
+    ],
+    [
+      "Custom DocPerm",
+      "31e3ra7fce"
+    ],
+    [
+      "Custom DocPerm",
+      "341s137up6"
+    ],
+    [
+      "Custom DocPerm",
+      "36pbnvqqec"
+    ],
+    [
+      "Custom DocPerm",
+      "39rumbbp5n"
+    ],
+    [
+      "Custom DocPerm",
+      "3d45587sjp"
+    ],
+    [
+      "Custom DocPerm",
+      "3d4c6fec06"
+    ],
+    [
+      "Custom DocPerm",
+      "3ftgcgfu2j"
+    ],
+    [
+      "Custom DocPerm",
+      "3oq9lmagk4"
+    ],
+    [
+      "Custom DocPerm",
+      "62ujkiliqk"
+    ],
+    [
+      "Custom DocPerm",
+      "64fq4i41cn"
+    ],
+    [
+      "Custom DocPerm",
+      "67cl5f1uia"
+    ],
+    [
+      "Custom DocPerm",
+      "6cidvfag5j"
+    ],
+    [
+      "Custom DocPerm",
+      "6kh7dak2g5"
+    ],
+    [
+      "Custom DocPerm",
+      "70dd5vp61f"
+    ],
+    [
+      "Custom DocPerm",
+      "70den9krrc"
+    ],
+    [
+      "Custom DocPerm",
+      "70df4r99qn"
+    ],
+    [
+      "Custom DocPerm",
+      "70doh11irl"
+    ],
+    [
+      "Custom DocPerm",
+      "70dpf620s7"
+    ],
+    [
+      "Custom DocPerm",
+      "70e0k30emb"
+    ],
+    [
+      "Custom DocPerm",
+      "70e53al2ed"
+    ],
+    [
+      "Custom DocPerm",
+      "70egsub1kr"
+    ],
+    [
+      "Custom DocPerm",
+      "70ekkf1u4o"
+    ],
+    [
+      "Custom DocPerm",
+      "70ep1qek27"
+    ],
+    [
+      "Custom DocPerm",
+      "70f2bl9r7p"
+    ],
+    [
+      "Custom DocPerm",
+      "70fd81bbs9"
+    ],
+    [
+      "Custom DocPerm",
+      "70fi5hak0s"
+    ],
+    [
+      "Custom DocPerm",
+      "70fs61apeh"
+    ],
+    [
+      "Custom DocPerm",
+      "70ft899hm9"
+    ],
+    [
+      "Custom DocPerm",
+      "70g106aif7"
+    ],
+    [
+      "Custom DocPerm",
+      "70g2vt12r3"
+    ],
+    [
+      "Custom DocPerm",
+      "70g4smqaqu"
+    ],
+    [
+      "Custom DocPerm",
+      "70gijf70be"
+    ],
+    [
+      "Custom DocPerm",
+      "70gk2drn46"
+    ],
+    [
+      "Custom DocPerm",
+      "70grdfriru"
+    ],
+    [
+      "Custom DocPerm",
+      "70gs1u6hv8"
+    ],
+    [
+      "Custom DocPerm",
+      "70h2kj3r7l"
+    ],
+    [
+      "Custom DocPerm",
+      "70h6rcu6g8"
+    ],
+    [
+      "Custom DocPerm",
+      "70hm2ivdsf"
+    ],
+    [
+      "Custom DocPerm",
+      "70hm8nba5v"
+    ],
+    [
+      "Custom DocPerm",
+      "70ho4k8col"
+    ],
+    [
+      "Custom DocPerm",
+      "70hv5626ns"
+    ],
+    [
+      "Custom DocPerm",
+      "70i5omdcnd"
+    ],
+    [
+      "Custom DocPerm",
+      "70i7fldt3l"
+    ],
+    [
+      "Custom DocPerm",
+      "70i9ou3fg8"
+    ],
+    [
+      "Custom DocPerm",
+      "70if4pf12b"
+    ],
+    [
+      "Custom DocPerm",
+      "70iftgjaj4"
+    ],
+    [
+      "Custom DocPerm",
+      "70ijl7cbqd"
+    ],
+    [
+      "Custom DocPerm",
+      "70isq3h6lm"
+    ],
+    [
+      "Custom DocPerm",
+      "70j9bl22ls"
+    ],
+    [
+      "Custom DocPerm",
+      "70jg4drod3"
+    ],
+    [
+      "Custom DocPerm",
+      "70jk81phj4"
+    ],
+    [
+      "Custom DocPerm",
+      "70jna6uerf"
+    ],
+    [
+      "Custom DocPerm",
+      "70jtp0qhlc"
+    ],
+    [
+      "Custom DocPerm",
+      "70jv0qdq7k"
+    ],
+    [
+      "Custom DocPerm",
+      "70jv1tdvrc"
+    ],
+    [
+      "Custom DocPerm",
+      "70k1rpq6j2"
+    ],
+    [
+      "Custom DocPerm",
+      "70ka1g3dib"
+    ],
+    [
+      "Custom DocPerm",
+      "70kbihiqn7"
+    ],
+    [
+      "Custom DocPerm",
+      "70kcgfp03e"
+    ],
+    [
+      "Custom DocPerm",
+      "70ki7qfj7l"
+    ],
+    [
+      "Custom DocPerm",
+      "70kimp676r"
+    ],
+    [
+      "Custom DocPerm",
+      "70knaqd5t9"
+    ],
+    [
+      "Custom DocPerm",
+      "70knmfc11i"
+    ],
+    [
+      "Custom DocPerm",
+      "70kti2ssum"
+    ],
+    [
+      "Custom DocPerm",
+      "70l5ff2abg"
+    ],
+    [
+      "Custom DocPerm",
+      "70lo9nimhn"
+    ],
+    [
+      "Custom DocPerm",
+      "70lr8hc822"
+    ],
+    [
+      "Custom DocPerm",
+      "70ltq0ri0k"
+    ],
+    [
+      "Custom DocPerm",
+      "70luql2d40"
+    ],
+    [
+      "Custom DocPerm",
+      "70m03muspg"
+    ],
+    [
+      "Custom DocPerm",
+      "70m1fe6scd"
+    ],
+    [
+      "Custom DocPerm",
+      "70m4v5glca"
+    ],
+    [
+      "Custom DocPerm",
+      "70m51f7ohb"
+    ],
+    [
+      "Custom DocPerm",
+      "70mh92erb7"
+    ],
+    [
+      "Custom DocPerm",
+      "70mktl66kq"
+    ],
+    [
+      "Custom DocPerm",
+      "70mnkri81b"
+    ],
+    [
+      "Custom DocPerm",
+      "70nb8jr361"
+    ],
+    [
+      "Custom DocPerm",
+      "70nmc8q0s4"
+    ],
+    [
+      "Custom DocPerm",
+      "70nuq5it7c"
+    ],
+    [
+      "Custom DocPerm",
+      "70nv3cv9i0"
+    ],
+    [
+      "Custom DocPerm",
+      "70nv7q2hds"
+    ],
+    [
+      "Custom DocPerm",
+      "70nvkenpjp"
+    ],
+    [
+      "Custom DocPerm",
+      "70o121t17e"
+    ],
+    [
+      "Custom DocPerm",
+      "70o2jd8t2o"
+    ],
+    [
+      "Custom DocPerm",
+      "70o71apo5g"
+    ],
+    [
+      "Custom DocPerm",
+      "70o9kamffk"
+    ],
+    [
+      "Custom DocPerm",
+      "70oddsbgos"
+    ],
+    [
+      "Custom DocPerm",
+      "70on2o3vet"
+    ],
+    [
+      "Custom DocPerm",
+      "70onfba7rp"
+    ],
+    [
+      "Custom DocPerm",
+      "70p5hmbroa"
+    ],
+    [
+      "Custom DocPerm",
+      "70pbehrla2"
+    ],
+    [
+      "Custom DocPerm",
+      "70pdfk0puk"
+    ],
+    [
+      "Custom DocPerm",
+      "70pijm9s2l"
+    ],
+    [
+      "Custom DocPerm",
+      "70pimq8urf"
+    ],
+    [
+      "Custom DocPerm",
+      "70pr153tr9"
+    ],
+    [
+      "Custom DocPerm",
+      "70pr3svoj6"
+    ],
+    [
+      "Custom DocPerm",
+      "70q2s3dk7b"
+    ],
+    [
+      "Custom DocPerm",
+      "70qbnq4mha"
+    ],
+    [
+      "Custom DocPerm",
+      "70qgr5mpn5"
+    ],
+    [
+      "Custom DocPerm",
+      "70qljjeobr"
+    ],
+    [
+      "Custom DocPerm",
+      "70qojt5ssa"
+    ],
+    [
+      "Custom DocPerm",
+      "70qpl48hb4"
+    ],
+    [
+      "Custom DocPerm",
+      "70r1am3qd7"
+    ],
+    [
+      "Custom DocPerm",
+      "70r1londcd"
+    ],
+    [
+      "Custom DocPerm",
+      "70rc329leb"
+    ],
+    [
+      "Custom DocPerm",
+      "70ro4k1qeq"
+    ],
+    [
+      "Custom DocPerm",
+      "70rvr0d2pl"
+    ],
+    [
+      "Custom DocPerm",
+      "70s05gj3s3"
+    ],
+    [
+      "Custom DocPerm",
+      "70s5l8lb67"
+    ],
+    [
+      "Custom DocPerm",
+      "70sj74mhj1"
+    ],
+    [
+      "Custom DocPerm",
+      "70sremhc2k"
+    ],
+    [
+      "Custom DocPerm",
+      "70srv20rji"
+    ],
+    [
+      "Custom DocPerm",
+      "70ssr7917j"
+    ],
+    [
+      "Custom DocPerm",
+      "70t3888vh9"
+    ],
+    [
+      "Custom DocPerm",
+      "70t7hcueqk"
+    ],
+    [
+      "Custom DocPerm",
+      "70tdo0t3o9"
+    ],
+    [
+      "Custom DocPerm",
+      "70tfa114ui"
+    ],
+    [
+      "Custom DocPerm",
+      "70tjf6e3n0"
+    ],
+    [
+      "Custom DocPerm",
+      "70tk5ihj4s"
+    ],
+    [
+      "Custom DocPerm",
+      "70tst409me"
+    ],
+    [
+      "Custom DocPerm",
+      "70u0b8ljpl"
+    ],
+    [
+      "Custom DocPerm",
+      "70u3et0v3o"
+    ],
+    [
+      "Custom DocPerm",
+      "70ufmbhg1g"
+    ],
+    [
+      "Custom DocPerm",
+      "70ugdc5qnf"
+    ],
+    [
+      "Custom DocPerm",
+      "70ul56g63u"
+    ],
+    [
+      "Custom DocPerm",
+      "70uqq8ul2k"
+    ],
+    [
+      "Custom DocPerm",
+      "70uqtrv7l8"
+    ],
+    [
+      "Custom DocPerm",
+      "70ut5mnlfm"
+    ],
+    [
+      "Custom DocPerm",
+      "70v5ve752i"
+    ],
+    [
+      "Custom DocPerm",
+      "70vd438gjv"
+    ],
+    [
+      "Custom DocPerm",
+      "70vitqvpnq"
+    ],
+    [
+      "Custom DocPerm",
+      "70vj00p8s1"
+    ],
+    [
+      "Custom DocPerm",
+      "70vnv5u8ju"
+    ],
+    [
+      "Custom DocPerm",
+      "70voratc5g"
+    ],
+    [
+      "Custom DocPerm",
+      "710jcgv1jg"
+    ],
+    [
+      "Custom DocPerm",
+      "710l0j7pjt"
+    ],
+    [
+      "Custom DocPerm",
+      "710l3uddl7"
+    ],
+    [
+      "Custom DocPerm",
+      "710mdpk51l"
+    ],
+    [
+      "Custom DocPerm",
+      "710rk2n0al"
+    ],
+    [
+      "Custom DocPerm",
+      "710ug9gnj2"
+    ],
+    [
+      "Custom DocPerm",
+      "7112pajlnb"
+    ],
+    [
+      "Custom DocPerm",
+      "71137901dj"
+    ],
+    [
+      "Custom DocPerm",
+      "711kob8mrj"
+    ],
+    [
+      "Custom DocPerm",
+      "711le8r8rv"
+    ],
+    [
+      "Custom DocPerm",
+      "711p4mht8f"
+    ],
+    [
+      "Custom DocPerm",
+      "711vc6k6i9"
+    ],
+    [
+      "Custom DocPerm",
+      "71290tpc1i"
+    ],
+    [
+      "Custom DocPerm",
+      "712kc5ptls"
+    ],
+    [
+      "Custom DocPerm",
+      "712nv2g5nd"
+    ],
+    [
+      "Custom DocPerm",
+      "712ooubg99"
+    ],
+    [
+      "Custom DocPerm",
+      "712snnbdvl"
+    ],
+    [
+      "Custom DocPerm",
+      "712uunbr63"
+    ],
+    [
+      "Custom DocPerm",
+      "7131jondaa"
+    ],
+    [
+      "Custom DocPerm",
+      "713304kcoc"
+    ],
+    [
+      "Custom DocPerm",
+      "713cp217ls"
+    ],
+    [
+      "Custom DocPerm",
+      "713lksab86"
+    ],
+    [
+      "Custom DocPerm",
+      "713n8th5g5"
+    ],
+    [
+      "Custom DocPerm",
+      "713po47f7r"
+    ],
+    [
+      "Custom DocPerm",
+      "713uad8ga3"
+    ],
+    [
+      "Custom DocPerm",
+      "7143sjdeii"
+    ],
+    [
+      "Custom DocPerm",
+      "71477kbo4k"
+    ],
+    [
+      "Custom DocPerm",
+      "7149lh7ffj"
+    ],
+    [
+      "Custom DocPerm",
+      "714c534mnq"
+    ],
+    [
+      "Custom DocPerm",
+      "714htuk172"
+    ],
+    [
+      "Custom DocPerm",
+      "714ngneu5q"
+    ],
+    [
+      "Custom DocPerm",
+      "714pp2unr4"
+    ],
+    [
+      "Custom DocPerm",
+      "7153s94u6s"
+    ],
+    [
+      "Custom DocPerm",
+      "715bomk3at"
+    ],
+    [
+      "Custom DocPerm",
+      "715cecdbn4"
+    ],
+    [
+      "Custom DocPerm",
+      "715hqiqimb"
+    ],
+    [
+      "Custom DocPerm",
+      "715pnfuqpg"
+    ],
+    [
+      "Custom DocPerm",
+      "715tl8i590"
+    ],
+    [
+      "Custom DocPerm",
+      "715ui6g6kf"
+    ],
+    [
+      "Custom DocPerm",
+      "71613v0fh5"
+    ],
+    [
+      "Custom DocPerm",
+      "7163n3o60f"
+    ],
+    [
+      "Custom DocPerm",
+      "716birobfp"
+    ],
+    [
+      "Custom DocPerm",
+      "716jshu63r"
+    ],
+    [
+      "Custom DocPerm",
+      "716l4kk0de"
+    ],
+    [
+      "Custom DocPerm",
+      "716lusghrg"
+    ],
+    [
+      "Custom DocPerm",
+      "71787qk01e"
+    ],
+    [
+      "Custom DocPerm",
+      "717a3atgmf"
+    ],
+    [
+      "Custom DocPerm",
+      "717dnsk35j"
+    ],
+    [
+      "Custom DocPerm",
+      "717h338485"
+    ],
+    [
+      "Custom DocPerm",
+      "717us0552q"
+    ],
+    [
+      "Custom DocPerm",
+      "717vfcpt9e"
+    ],
+    [
+      "Custom DocPerm",
+      "718i0vtcrb"
+    ],
+    [
+      "Custom DocPerm",
+      "718mivulcv"
+    ],
+    [
+      "Custom DocPerm",
+      "718pkmo313"
+    ],
+    [
+      "Custom DocPerm",
+      "718s56k58j"
+    ],
+    [
+      "Custom DocPerm",
+      "718s5ude8g"
+    ],
+    [
+      "Custom DocPerm",
+      "718vlh08b8"
+    ],
+    [
+      "Custom DocPerm",
+      "71n828srll"
+    ],
+    [
+      "Custom DocPerm",
+      "71n8vnr5au"
+    ],
+    [
+      "Custom DocPerm",
+      "71ndmlqrpf"
+    ],
+    [
+      "Custom DocPerm",
+      "71ng71ct31"
+    ],
+    [
+      "Custom DocPerm",
+      "71nks6trok"
+    ],
+    [
+      "Custom DocPerm",
+      "71occbm2bv"
+    ],
+    [
+      "Custom DocPerm",
+      "71okks30ni"
+    ],
+    [
+      "Custom DocPerm",
+      "71olblmbfn"
+    ],
+    [
+      "Custom DocPerm",
+      "71ovre2t8n"
+    ],
+    [
+      "Custom DocPerm",
+      "71p2uerd01"
+    ],
+    [
+      "Custom DocPerm",
+      "71pbbhsik1"
+    ],
+    [
+      "Custom DocPerm",
+      "71pbnk5um6"
+    ],
+    [
+      "Custom DocPerm",
+      "71pnmbvieb"
+    ],
+    [
+      "Custom DocPerm",
+      "71pvcgm3s5"
+    ],
+    [
+      "Custom DocPerm",
+      "71q981v71j"
+    ],
+    [
+      "Custom DocPerm",
+      "71qfnb2uif"
+    ],
+    [
+      "Custom DocPerm",
+      "71qkgsb37u"
+    ],
+    [
+      "Custom DocPerm",
+      "71qlebhjeo"
+    ],
+    [
+      "Custom DocPerm",
+      "71qsb6o5fv"
+    ],
+    [
+      "Custom DocPerm",
+      "71s3v60hkr"
+    ],
+    [
+      "Custom DocPerm",
+      "72biuacptn"
+    ],
+    [
+      "Custom DocPerm",
+      "72c1ehpung"
+    ],
+    [
+      "Custom DocPerm",
+      "72c5k6749b"
+    ],
+    [
+      "Custom DocPerm",
+      "72ce308t2j"
+    ],
+    [
+      "Custom DocPerm",
+      "72chmnfv3d"
+    ],
+    [
+      "Custom DocPerm",
+      "72cneii4js"
+    ],
+    [
+      "Custom DocPerm",
+      "72ct9dav2r"
+    ],
+    [
+      "Custom DocPerm",
+      "73okpi4cip"
+    ],
+    [
+      "Custom DocPerm",
+      "73r2cb4iia"
+    ],
+    [
+      "Custom DocPerm",
+      "74civrhmke"
+    ],
+    [
+      "Custom DocPerm",
+      "74etlv7p8r"
+    ],
+    [
+      "Custom DocPerm",
+      "74i3n2dc1p"
+    ],
+    [
+      "Custom DocPerm",
+      "74rcullfje"
+    ],
+    [
+      "Custom DocPerm",
+      "751rrkt66n"
+    ],
+    [
+      "Custom DocPerm",
+      "7541vqv0ta"
+    ],
+    [
+      "Custom DocPerm",
+      "7575qdiorh"
+    ],
+    [
+      "Custom DocPerm",
+      "75aqc7m595"
+    ],
+    [
+      "Custom DocPerm",
+      "75b25q69kq"
+    ],
+    [
+      "Custom DocPerm",
+      "75ck4loqgf"
+    ],
+    [
+      "Custom DocPerm",
+      "75cnn8ra3i"
+    ],
+    [
+      "Custom DocPerm",
+      "75evrigofp"
+    ],
+    [
+      "Custom DocPerm",
+      "75mjada87o"
+    ],
+    [
+      "Custom DocPerm",
+      "7847p333gq"
+    ],
+    [
+      "Custom DocPerm",
+      "7854jlbu67"
+    ],
+    [
+      "Custom DocPerm",
+      "7855hokrf8"
+    ],
+    [
+      "Custom DocPerm",
+      "785878mm6r"
+    ],
+    [
+      "Custom DocPerm",
+      "7859lo9s98"
+    ],
+    [
+      "Custom DocPerm",
+      "785afkhtvd"
+    ],
+    [
+      "Custom DocPerm",
+      "785m29m23l"
+    ],
+    [
+      "Custom DocPerm",
+      "785uathli7"
+    ],
+    [
+      "Custom DocPerm",
+      "7d4i8dkfng"
+    ],
+    [
+      "Custom DocPerm",
+      "7hd4bpbvio"
+    ],
+    [
+      "Custom DocPerm",
+      "7mciqm6bil"
+    ],
+    [
+      "Custom DocPerm",
+      "7md6r1bk6h"
+    ],
+    [
+      "Custom DocPerm",
+      "7md8fnad5k"
+    ],
+    [
+      "Custom DocPerm",
+      "7mdf9ultjg"
+    ],
+    [
+      "Custom DocPerm",
+      "7mdhnvfsc5"
+    ],
+    [
+      "Custom DocPerm",
+      "7mdiae4ea6"
+    ],
+    [
+      "Custom DocPerm",
+      "7rhqhbmh3k"
+    ],
+    [
+      "Custom DocPerm",
+      "7rhr14a78d"
+    ],
+    [
+      "Custom DocPerm",
+      "7ri8fh09gi"
+    ],
+    [
+      "Custom DocPerm",
+      "7rie4r7h0e"
+    ],
+    [
+      "Custom DocPerm",
+      "7rim9vo9i5"
+    ],
+    [
+      "Custom DocPerm",
+      "7riv3g16kl"
+    ],
+    [
+      "Custom DocPerm",
+      "7rk1kdclmn"
+    ],
+    [
+      "Custom DocPerm",
+      "7rk2scvppr"
+    ],
+    [
+      "Custom DocPerm",
+      "7rk6op0s7p"
+    ],
+    [
+      "Custom DocPerm",
+      "7rk82lhqsb"
+    ],
+    [
+      "Custom DocPerm",
+      "7rk9h6m2a2"
+    ],
+    [
+      "Custom DocPerm",
+      "7rkh9c23no"
+    ],
+    [
+      "Custom DocPerm",
+      "7rkkk1pcet"
+    ],
+    [
+      "Custom DocPerm",
+      "7rko8ar05r"
+    ],
+    [
+      "Custom DocPerm",
+      "7rkvf9g7ni"
+    ],
+    [
+      "Custom DocPerm",
+      "7rkvhlmfv0"
+    ],
+    [
+      "Custom DocPerm",
+      "7rl2fplulj"
+    ],
+    [
+      "Custom DocPerm",
+      "7rm8palfpf"
+    ],
+    [
+      "Custom DocPerm",
+      "7rmnnrkqu3"
+    ],
+    [
+      "Custom DocPerm",
+      "7rmprfb2cv"
+    ],
+    [
+      "Custom DocPerm",
+      "7rn2pt57n3"
+    ],
+    [
+      "Custom DocPerm",
+      "7rn3k9qkta"
+    ],
+    [
+      "Custom DocPerm",
+      "7rnlerus00"
+    ],
+    [
+      "Custom DocPerm",
+      "7rnls3qoj9"
+    ],
+    [
+      "Custom DocPerm",
+      "7rns55pbfn"
+    ],
+    [
+      "Custom DocPerm",
+      "7roa2sb21m"
+    ],
+    [
+      "Custom DocPerm",
+      "7roi2fe7v6"
+    ],
+    [
+      "Custom DocPerm",
+      "7romtk4v7n"
+    ],
+    [
+      "Custom DocPerm",
+      "7roqoqeoh1"
+    ],
+    [
+      "Custom DocPerm",
+      "7rotbsh4ij"
+    ],
+    [
+      "Custom DocPerm",
+      "7roujn04g5"
+    ],
+    [
+      "Custom DocPerm",
+      "7rp96j5vl3"
+    ],
+    [
+      "Custom DocPerm",
+      "7rpf69i8tj"
+    ],
+    [
+      "Custom DocPerm",
+      "7rpkp5c9mo"
+    ],
+    [
+      "Custom DocPerm",
+      "7rqaooqori"
+    ],
+    [
+      "Custom DocPerm",
+      "7rqg0h8cmo"
+    ],
+    [
+      "Custom DocPerm",
+      "7rqvurs05h"
+    ],
+    [
+      "Custom DocPerm",
+      "7rrald1f1m"
+    ],
+    [
+      "Custom DocPerm",
+      "7rrkmo1694"
+    ],
+    [
+      "Custom DocPerm",
+      "7rrmhj9pii"
+    ],
+    [
+      "Custom DocPerm",
+      "7rt7h1aqff"
+    ],
+    [
+      "Custom DocPerm",
+      "7rtlg7n932"
+    ],
+    [
+      "Custom DocPerm",
+      "7rts23umm5"
+    ],
+    [
+      "Custom DocPerm",
+      "7rturivs4g"
+    ],
+    [
+      "Custom DocPerm",
+      "7ruacmrqmb"
+    ],
+    [
+      "Custom DocPerm",
+      "7rubtahe6q"
+    ],
+    [
+      "Custom DocPerm",
+      "7rue188ua3"
+    ],
+    [
+      "Custom DocPerm",
+      "7rugcbedj5"
+    ],
+    [
+      "Custom DocPerm",
+      "7ruhgmg529"
+    ],
+    [
+      "Custom DocPerm",
+      "7rum6600nj"
+    ],
+    [
+      "Custom DocPerm",
+      "7runkbr6qi"
+    ],
+    [
+      "Custom DocPerm",
+      "7runoqeomk"
+    ],
+    [
+      "Custom DocPerm",
+      "7ruund1s94"
+    ],
+    [
+      "Custom DocPerm",
+      "7rvgtscfb0"
+    ],
+    [
+      "Custom DocPerm",
+      "7s094d0nbm"
+    ],
+    [
+      "Custom DocPerm",
+      "7s094nling"
+    ],
+    [
+      "Custom DocPerm",
+      "7s0asuiqd0"
+    ],
+    [
+      "Custom DocPerm",
+      "7s0f9hui0l"
+    ],
+    [
+      "Custom DocPerm",
+      "7s10t3a6pl"
+    ],
+    [
+      "Custom DocPerm",
+      "7s1bmqeq1r"
+    ],
+    [
+      "Custom DocPerm",
+      "7s1gia8s0l"
+    ],
+    [
+      "Custom DocPerm",
+      "7s1le7b83h"
+    ],
+    [
+      "Custom DocPerm",
+      "7s1pjlqgi4"
+    ],
+    [
+      "Custom DocPerm",
+      "7s31pftenk"
+    ],
+    [
+      "Custom DocPerm",
+      "7s32p7qb13"
+    ],
+    [
+      "Custom DocPerm",
+      "7s3buj2rmo"
+    ],
+    [
+      "Custom DocPerm",
+      "7s3ill4q0m"
+    ],
+    [
+      "Custom DocPerm",
+      "7s3nu1luo1"
+    ],
+    [
+      "Custom DocPerm",
+      "7s43q9j9vt"
+    ],
+    [
+      "Custom DocPerm",
+      "7s4dir8ap5"
+    ],
+    [
+      "Custom DocPerm",
+      "7s4e9rbqd2"
+    ],
+    [
+      "Custom DocPerm",
+      "7s4r07t0qg"
+    ],
+    [
+      "Custom DocPerm",
+      "7s4tqk36tu"
+    ],
+    [
+      "Custom DocPerm",
+      "7s54v0krnr"
+    ],
+    [
+      "Custom DocPerm",
+      "7s61gnn609"
+    ],
+    [
+      "Custom DocPerm",
+      "7s6coj2bs9"
+    ],
+    [
+      "Custom DocPerm",
+      "7s6gnp0j5h"
+    ],
+    [
+      "Custom DocPerm",
+      "7s6j39c8qq"
+    ],
+    [
+      "Custom DocPerm",
+      "7s6so2q0m1"
+    ],
+    [
+      "Custom DocPerm",
+      "7s6vrpc6kj"
+    ],
+    [
+      "Custom DocPerm",
+      "7s7m1hbmbe"
+    ],
+    [
+      "Custom DocPerm",
+      "7s7vkj5g88"
+    ],
+    [
+      "Custom DocPerm",
+      "7s92tlt3qm"
+    ],
+    [
+      "Custom DocPerm",
+      "7s99dirkp3"
+    ],
+    [
+      "Custom DocPerm",
+      "7s9tgcvkv3"
+    ],
+    [
+      "Custom DocPerm",
+      "7sa2ihgfcb"
+    ],
+    [
+      "Custom DocPerm",
+      "7sa5g52n6v"
+    ],
+    [
+      "Custom DocPerm",
+      "7safc74qkb"
+    ],
+    [
+      "Custom DocPerm",
+      "7sai11rcj7"
+    ],
+    [
+      "Custom DocPerm",
+      "7sam3uo7ik"
+    ],
+    [
+      "Custom DocPerm",
+      "7samv5r10f"
+    ],
+    [
+      "Custom DocPerm",
+      "7sb519q33f"
+    ],
+    [
+      "Custom DocPerm",
+      "7sbagksdui"
+    ],
+    [
+      "Custom DocPerm",
+      "7sbpkrcfre"
+    ],
+    [
+      "Custom DocPerm",
+      "7sc1furnsh"
+    ],
+    [
+      "Custom DocPerm",
+      "7sc9dq83kp"
+    ],
+    [
+      "Custom DocPerm",
+      "7sccru37qh"
+    ],
+    [
+      "Custom DocPerm",
+      "7scgsg1ogj"
+    ],
+    [
+      "Custom DocPerm",
+      "7sdo5fh399"
+    ],
+    [
+      "Custom DocPerm",
+      "7se18rgi7c"
+    ],
+    [
+      "Custom DocPerm",
+      "7se49alqa3"
+    ],
+    [
+      "Custom DocPerm",
+      "7se79v99rs"
+    ],
+    [
+      "Custom DocPerm",
+      "7senudg63q"
+    ],
+    [
+      "Custom DocPerm",
+      "7sf07o6rbv"
+    ],
+    [
+      "Custom DocPerm",
+      "7sf75m36mg"
+    ],
+    [
+      "Custom DocPerm",
+      "7sf86h4190"
+    ],
+    [
+      "Custom DocPerm",
+      "7sfjhiucf2"
+    ],
+    [
+      "Custom DocPerm",
+      "7sflg874aa"
+    ],
+    [
+      "Custom DocPerm",
+      "7sfttrg1b3"
+    ],
+    [
+      "Custom DocPerm",
+      "7sgid98sbo"
+    ],
+    [
+      "Custom DocPerm",
+      "7sgvi1rkmc"
+    ],
+    [
+      "Custom DocPerm",
+      "7shdoranhn"
+    ],
+    [
+      "Custom DocPerm",
+      "7shvf0cfrd"
+    ],
+    [
+      "Custom DocPerm",
+      "7sifm60h91"
+    ],
+    [
+      "Custom DocPerm",
+      "7siggkol9u"
+    ],
+    [
+      "Custom DocPerm",
+      "7sioflbb7t"
+    ],
+    [
+      "Custom DocPerm",
+      "7sirj6eu8r"
+    ],
+    [
+      "Custom DocPerm",
+      "7siugc8bc9"
+    ],
+    [
+      "Custom DocPerm",
+      "7sjbner7i9"
+    ],
+    [
+      "Custom DocPerm",
+      "7skjk70cct"
+    ],
+    [
+      "Custom DocPerm",
+      "7sl7lvog4n"
+    ],
+    [
+      "Custom DocPerm",
+      "7sl7omrd8a"
+    ],
+    [
+      "Custom DocPerm",
+      "7slb08a4lb"
+    ],
+    [
+      "Custom DocPerm",
+      "7slrnlplv8"
+    ],
+    [
+      "Custom DocPerm",
+      "7sm6hndl09"
+    ],
+    [
+      "Custom DocPerm",
+      "7sml16bs7b"
+    ],
+    [
+      "Custom DocPerm",
+      "7smvjhngst"
+    ],
+    [
+      "Custom DocPerm",
+      "7sn9thk5f1"
+    ],
+    [
+      "Custom DocPerm",
+      "7snchs86tk"
+    ],
+    [
+      "Custom DocPerm",
+      "7sngg907o2"
+    ],
+    [
+      "Custom DocPerm",
+      "7snn8uchsb"
+    ],
+    [
+      "Custom DocPerm",
+      "7sntq0imjp"
+    ],
+    [
+      "Custom DocPerm",
+      "7sok7r13fc"
+    ],
+    [
+      "Custom DocPerm",
+      "7soohthcb3"
+    ],
+    [
+      "Custom DocPerm",
+      "7spcbakqtd"
+    ],
+    [
+      "Custom DocPerm",
+      "7sq5r9h17a"
+    ],
+    [
+      "Custom DocPerm",
+      "7sqbh43v8v"
+    ],
+    [
+      "Custom DocPerm",
+      "7sqipicp6p"
+    ],
+    [
+      "Custom DocPerm",
+      "7sr3h4rpuv"
+    ],
+    [
+      "Custom DocPerm",
+      "7sridaaqfo"
+    ],
+    [
+      "Custom DocPerm",
+      "7srlt34gn0"
+    ],
+    [
+      "Custom DocPerm",
+      "7sskt9pmfh"
+    ],
+    [
+      "Custom DocPerm",
+      "7st2885vkq"
+    ],
+    [
+      "Custom DocPerm",
+      "7st7oiphti"
+    ],
+    [
+      "Custom DocPerm",
+      "7su8bi793p"
+    ],
+    [
+      "Custom DocPerm",
+      "7sufn8g9jk"
+    ],
+    [
+      "Custom DocPerm",
+      "7sur6h30j7"
+    ],
+    [
+      "Custom DocPerm",
+      "7t06re6aa4"
+    ],
+    [
+      "Custom DocPerm",
+      "7t0856g0mu"
+    ],
+    [
+      "Custom DocPerm",
+      "7t08s7nn3f"
+    ],
+    [
+      "Custom DocPerm",
+      "7t0p14dpdg"
+    ],
+    [
+      "Custom DocPerm",
+      "7t0qiieofc"
+    ],
+    [
+      "Custom DocPerm",
+      "7t0qn0aeh7"
+    ],
+    [
+      "Custom DocPerm",
+      "7t0uqg6qne"
+    ],
+    [
+      "Custom DocPerm",
+      "7t12qhthic"
+    ],
+    [
+      "Custom DocPerm",
+      "7t1ehfvcn7"
+    ],
+    [
+      "Custom DocPerm",
+      "7t1k3kggfq"
+    ],
+    [
+      "Custom DocPerm",
+      "7t3d156a69"
+    ],
+    [
+      "Custom DocPerm",
+      "7t3k454hbm"
+    ],
+    [
+      "Custom DocPerm",
+      "7t3rk2f7qf"
+    ],
+    [
+      "Custom DocPerm",
+      "7t47a6eegq"
+    ],
+    [
+      "Custom DocPerm",
+      "7t4k7066d5"
+    ],
+    [
+      "Custom DocPerm",
+      "7t4poaj9nm"
+    ],
+    [
+      "Custom DocPerm",
+      "7t55t0v4us"
+    ],
+    [
+      "Custom DocPerm",
+      "7t61fih8l6"
+    ],
+    [
+      "Custom DocPerm",
+      "7t6jc0qqis"
+    ],
+    [
+      "Custom DocPerm",
+      "7t6pp9a669"
+    ],
+    [
+      "Custom DocPerm",
+      "7t7cunkq9b"
+    ],
+    [
+      "Custom DocPerm",
+      "7t7fk5142s"
+    ],
+    [
+      "Custom DocPerm",
+      "7t7ri9jbkb"
+    ],
+    [
+      "Custom DocPerm",
+      "7t7vc4tpsl"
+    ],
+    [
+      "Custom DocPerm",
+      "7t84e1b8ht"
+    ],
+    [
+      "Custom DocPerm",
+      "7t8sg3vddr"
+    ],
+    [
+      "Custom DocPerm",
+      "7ta6dufgnl"
+    ],
+    [
+      "Custom DocPerm",
+      "7ta7t5n67u"
+    ],
+    [
+      "Custom DocPerm",
+      "7tacbt3ol9"
+    ],
+    [
+      "Custom DocPerm",
+      "7tadnraqqk"
+    ],
+    [
+      "Custom DocPerm",
+      "7tae1e90rd"
+    ],
+    [
+      "Custom DocPerm",
+      "7tafi71u5p"
+    ],
+    [
+      "Custom DocPerm",
+      "7tah4ttdq5"
+    ],
+    [
+      "Custom DocPerm",
+      "7taktntcua"
+    ],
+    [
+      "Custom DocPerm",
+      "7tasv5e3fs"
+    ],
+    [
+      "Custom DocPerm",
+      "7tat48mdb1"
+    ],
+    [
+      "Custom DocPerm",
+      "7tc1dldcof"
+    ],
+    [
+      "Custom DocPerm",
+      "7tc7js14pb"
+    ],
+    [
+      "Custom DocPerm",
+      "7tcu6rs6nc"
+    ],
+    [
+      "Custom DocPerm",
+      "7td41k3n3r"
+    ],
+    [
+      "Custom DocPerm",
+      "7td5bo58p1"
+    ],
+    [
+      "Custom DocPerm",
+      "7tdm3cfspq"
+    ],
+    [
+      "Custom DocPerm",
+      "7tduoj4uv7"
+    ],
+    [
+      "Custom DocPerm",
+      "7tefb8rotr"
+    ],
+    [
+      "Custom DocPerm",
+      "7tf4v0d64j"
+    ],
+    [
+      "Custom DocPerm",
+      "7tfhs33n0j"
+    ],
+    [
+      "Custom DocPerm",
+      "7tfj66v5mm"
+    ],
+    [
+      "Custom DocPerm",
+      "7tg1dggmk7"
+    ],
+    [
+      "Custom DocPerm",
+      "7tg4fomamt"
+    ],
+    [
+      "Custom DocPerm",
+      "7tg7ihheie"
+    ],
+    [
+      "Custom DocPerm",
+      "7tgcqs14mk"
+    ],
+    [
+      "Custom DocPerm",
+      "7tgkin5u62"
+    ],
+    [
+      "Custom DocPerm",
+      "7tgr3dueq8"
+    ],
+    [
+      "Custom DocPerm",
+      "7tguc8atpc"
+    ],
+    [
+      "Custom DocPerm",
+      "7th4q4tnil"
+    ],
+    [
+      "Custom DocPerm",
+      "7thfdv8ej1"
+    ],
+    [
+      "Custom DocPerm",
+      "7thijt49lg"
+    ],
+    [
+      "Custom DocPerm",
+      "7tj4rnbmmj"
+    ],
+    [
+      "Custom DocPerm",
+      "7tjosjkn0d"
+    ],
+    [
+      "Custom DocPerm",
+      "7tk30mns93"
+    ],
+    [
+      "Custom DocPerm",
+      "7tk4m12di4"
+    ],
+    [
+      "Custom DocPerm",
+      "7tkl0dffao"
+    ],
+    [
+      "Custom DocPerm",
+      "7tkqas1kod"
+    ],
+    [
+      "Custom DocPerm",
+      "7tks52154i"
+    ],
+    [
+      "Custom DocPerm",
+      "7tkvbl8r64"
+    ],
+    [
+      "Custom DocPerm",
+      "7tm1iiii4p"
+    ],
+    [
+      "Custom DocPerm",
+      "7tm7b3hpq5"
+    ],
+    [
+      "Custom DocPerm",
+      "7tmcs0nclh"
+    ],
+    [
+      "Custom DocPerm",
+      "7tmjkfv18b"
+    ],
+    [
+      "Custom DocPerm",
+      "7tmvhfu70o"
+    ],
+    [
+      "Custom DocPerm",
+      "7tn1p8pvu4"
+    ],
+    [
+      "Custom DocPerm",
+      "7tn5p0p6k7"
+    ],
+    [
+      "Custom DocPerm",
+      "7tncuqh2ua"
+    ],
+    [
+      "Custom DocPerm",
+      "7tnd0sslm0"
+    ],
+    [
+      "Custom DocPerm",
+      "7tnquavtq8"
+    ],
+    [
+      "Custom DocPerm",
+      "7tp7ea0k16"
+    ],
+    [
+      "Custom DocPerm",
+      "7tp8siq52b"
+    ],
+    [
+      "Custom DocPerm",
+      "7tpfuqm4ss"
+    ],
+    [
+      "Custom DocPerm",
+      "7tq6p268mn"
+    ],
+    [
+      "Custom DocPerm",
+      "7tqdlgo0b6"
+    ],
+    [
+      "Custom DocPerm",
+      "7tqkuf59mc"
+    ],
+    [
+      "Custom DocPerm",
+      "7ts0klrv0j"
+    ],
+    [
+      "Custom DocPerm",
+      "7ts48qvasc"
+    ],
+    [
+      "Custom DocPerm",
+      "7tt2obeqt4"
+    ],
+    [
+      "Custom DocPerm",
+      "7ttiu90ahd"
+    ],
+    [
+      "Custom DocPerm",
+      "7tu97e1kcj"
+    ],
+    [
+      "Custom DocPerm",
+      "7tubj6p2fs"
+    ],
+    [
+      "Custom DocPerm",
+      "7tucenn1mk"
+    ],
+    [
+      "Custom DocPerm",
+      "7tue7279rg"
+    ],
+    [
+      "Custom DocPerm",
+      "7tuqqvcfeu"
+    ],
+    [
+      "Custom DocPerm",
+      "7u05pl04le"
+    ],
+    [
+      "Custom DocPerm",
+      "7u08v1spf0"
+    ],
+    [
+      "Custom DocPerm",
+      "7u0pe4oihs"
+    ],
+    [
+      "Custom DocPerm",
+      "7u1420ut3t"
+    ],
+    [
+      "Custom DocPerm",
+      "7u1em0es4j"
+    ],
+    [
+      "Custom DocPerm",
+      "7u1h4ukgp7"
+    ],
+    [
+      "Custom DocPerm",
+      "7u1jpcusdq"
+    ],
+    [
+      "Custom DocPerm",
+      "7u1rruc044"
+    ],
+    [
+      "Custom DocPerm",
+      "7u28rua6ed"
+    ],
+    [
+      "Custom DocPerm",
+      "7u2gi3ilf3"
+    ],
+    [
+      "Custom DocPerm",
+      "7u2griqcau"
+    ],
+    [
+      "Custom DocPerm",
+      "7u356k10e8"
+    ],
+    [
+      "Custom DocPerm",
+      "7u37o1ub7p"
+    ],
+    [
+      "Custom DocPerm",
+      "7u38m5iraq"
+    ],
+    [
+      "Custom DocPerm",
+      "7u3sdrqmsr"
+    ],
+    [
+      "Custom DocPerm",
+      "7u4f5c07q3"
+    ],
+    [
+      "Custom DocPerm",
+      "7u4lmfc4pj"
+    ],
+    [
+      "Custom DocPerm",
+      "7u4nuspnvi"
+    ],
+    [
+      "Custom DocPerm",
+      "7u5hpib36o"
+    ],
+    [
+      "Custom DocPerm",
+      "7u5rrrc4h1"
+    ],
+    [
+      "Custom DocPerm",
+      "7u6305dqr7"
+    ],
+    [
+      "Custom DocPerm",
+      "7u6jfkmdr1"
+    ],
+    [
+      "Custom DocPerm",
+      "7u7ed7u2r3"
+    ],
+    [
+      "Custom DocPerm",
+      "7u7k66bb00"
+    ],
+    [
+      "Custom DocPerm",
+      "7u7l15k2af"
+    ],
+    [
+      "Custom DocPerm",
+      "7u7rfan0j3"
+    ],
+    [
+      "Custom DocPerm",
+      "7u81huah3s"
+    ],
+    [
+      "Custom DocPerm",
+      "7u8nrk5e6u"
+    ],
+    [
+      "Custom DocPerm",
+      "7ua3kbcqde"
+    ],
+    [
+      "Custom DocPerm",
+      "7uabmii30l"
+    ],
+    [
+      "Custom DocPerm",
+      "7uagff5eh7"
+    ],
+    [
+      "Custom DocPerm",
+      "7uakk7obft"
+    ],
+    [
+      "Custom DocPerm",
+      "7uakmumsc3"
+    ],
+    [
+      "Custom DocPerm",
+      "7uaoe34b23"
+    ],
+    [
+      "Custom DocPerm",
+      "7uap65h3qt"
+    ],
+    [
+      "Custom DocPerm",
+      "7uaq9ptpqu"
+    ],
+    [
+      "Custom DocPerm",
+      "7uc5904bdb"
+    ],
+    [
+      "Custom DocPerm",
+      "7uca7mitth"
+    ],
+    [
+      "Custom DocPerm",
+      "7ucpftt0s2"
+    ],
+    [
+      "Custom DocPerm",
+      "7ucrgai93r"
+    ],
+    [
+      "Custom DocPerm",
+      "7udfg4vm2j"
+    ],
+    [
+      "Custom DocPerm",
+      "7udnedglgt"
+    ],
+    [
+      "Custom DocPerm",
+      "7ueims7s1u"
+    ],
+    [
+      "Custom DocPerm",
+      "7ueo09ijqv"
+    ],
+    [
+      "Custom DocPerm",
+      "7ueopsoraj"
+    ],
+    [
+      "Custom DocPerm",
+      "7uf33baitd"
+    ],
+    [
+      "Custom DocPerm",
+      "7ugah6gg4p"
+    ],
+    [
+      "Custom DocPerm",
+      "7ugmeo160j"
+    ],
+    [
+      "Custom DocPerm",
+      "7ugn04govs"
+    ],
+    [
+      "Custom DocPerm",
+      "7ugq5g4c8j"
+    ],
+    [
+      "Custom DocPerm",
+      "7uh5br5dv3"
+    ],
+    [
+      "Custom DocPerm",
+      "7uh9lh6s5e"
+    ],
+    [
+      "Custom DocPerm",
+      "7uhcfpdbkq"
+    ],
+    [
+      "Custom DocPerm",
+      "7uhf21mp2v"
+    ],
+    [
+      "Custom DocPerm",
+      "7uhsgvgoqi"
+    ],
+    [
+      "Custom DocPerm",
+      "7ui65bc7u8"
+    ],
+    [
+      "Custom DocPerm",
+      "7ui6dvi4a0"
+    ],
+    [
+      "Custom DocPerm",
+      "7uiciac7pb"
+    ],
+    [
+      "Custom DocPerm",
+      "7uid401o0g"
+    ],
+    [
+      "Custom DocPerm",
+      "7uif9drkku"
+    ],
+    [
+      "Custom DocPerm",
+      "7uiitdhoqj"
+    ],
+    [
+      "Custom DocPerm",
+      "7uijdskheh"
+    ],
+    [
+      "Custom DocPerm",
+      "7uioh6vv77"
+    ],
+    [
+      "Custom DocPerm",
+      "7uj1hr3r75"
+    ],
+    [
+      "Custom DocPerm",
+      "7ujn5v6mnm"
+    ],
+    [
+      "Custom DocPerm",
+      "7ujt4hnpjd"
+    ],
+    [
+      "Custom DocPerm",
+      "7uju0hic5q"
+    ],
+    [
+      "Custom DocPerm",
+      "7ukqc48jrl"
+    ],
+    [
+      "Custom DocPerm",
+      "7ul8iiv12d"
+    ],
+    [
+      "Custom DocPerm",
+      "7ulkqoss3n"
+    ],
+    [
+      "Custom DocPerm",
+      "7um6qf4emo"
+    ],
+    [
+      "Custom DocPerm",
+      "7um726stp8"
+    ],
+    [
+      "Custom DocPerm",
+      "7umlb5ka7o"
+    ],
+    [
+      "Custom DocPerm",
+      "7umn7jvkq2"
+    ],
+    [
+      "Custom DocPerm",
+      "7un980kqce"
+    ],
+    [
+      "Custom DocPerm",
+      "7un9nid5cn"
+    ],
+    [
+      "Custom DocPerm",
+      "7unaf4edth"
+    ],
+    [
+      "Custom DocPerm",
+      "7ungv3q6c1"
+    ],
+    [
+      "Custom DocPerm",
+      "7uns9a0pfq"
+    ],
+    [
+      "Custom DocPerm",
+      "7unv2hn63a"
+    ],
+    [
+      "Custom DocPerm",
+      "7uo6jnkebs"
+    ],
+    [
+      "Custom DocPerm",
+      "7up3nm5844"
+    ],
+    [
+      "Custom DocPerm",
+      "7upe745qvp"
+    ],
+    [
+      "Custom DocPerm",
+      "87sgb5qd0s"
+    ],
+    [
+      "Custom DocPerm",
+      "8n15a87l7c"
+    ],
+    [
+      "Custom DocPerm",
+      "8n215fdmme"
+    ],
+    [
+      "Custom DocPerm",
+      "8n24t97lko"
+    ],
+    [
+      "Custom DocPerm",
+      "8n2nkuql0g"
+    ],
+    [
+      "Custom DocPerm",
+      "930bgj7qv1"
+    ],
+    [
+      "Custom DocPerm",
+      "948eh4b7sq"
+    ],
+    [
+      "Custom DocPerm",
+      "9bolvcshia"
+    ],
+    [
+      "Custom DocPerm",
+      "9fbjvs38lo"
+    ],
+    [
+      "Custom DocPerm",
+      "9l66f06st8"
+    ],
+    [
+      "Custom DocPerm",
+      "9mv09cu6fd"
+    ],
+    [
+      "Custom DocPerm",
+      "9qip2e2f5h"
+    ],
+    [
+      "Custom DocPerm",
+      "b1oed1bsuv"
+    ],
+    [
+      "Custom DocPerm",
+      "b48taeje7b"
+    ],
+    [
+      "Custom DocPerm",
+      "b5qardotpq"
+    ],
+    [
+      "Custom DocPerm",
+      "b9nk6u6vvq"
+    ],
+    [
+      "Custom DocPerm",
+      "bd09vd7tch"
+    ],
+    [
+      "Custom DocPerm",
+      "bjrlv7rul2"
+    ],
+    [
+      "Custom DocPerm",
+      "bn4gehfn84"
+    ],
+    [
+      "Custom DocPerm",
+      "boh2ohi9d6"
+    ],
+    [
+      "Custom DocPerm",
+      "bohb0jq7je"
+    ],
+    [
+      "Custom DocPerm",
+      "bohd1a58gs"
+    ],
+    [
+      "Custom DocPerm",
+      "bohf8tl7mp"
+    ],
+    [
+      "Custom DocPerm",
+      "boi1hhlf49"
+    ],
+    [
+      "Custom DocPerm",
+      "boi6i89tlr"
+    ],
+    [
+      "Custom DocPerm",
+      "boiavrah9o"
+    ],
+    [
+      "Custom DocPerm",
+      "boiiph8833"
+    ],
+    [
+      "Custom DocPerm",
+      "boior0q9pr"
+    ],
+    [
+      "Custom DocPerm",
+      "boj25b4efq"
+    ],
+    [
+      "Custom DocPerm",
+      "bsurq10hj3"
+    ],
+    [
+      "Custom DocPerm",
+      "c2h8mfv944"
+    ],
+    [
+      "Custom DocPerm",
+      "c678q07eqn"
+    ],
+    [
+      "Custom DocPerm",
+      "c7sl3u1596"
+    ],
+    [
+      "Custom DocPerm",
+      "c7tlpa1qqs"
+    ],
+    [
+      "Custom DocPerm",
+      "c7tr92bjlq"
+    ],
+    [
+      "Custom DocPerm",
+      "c7trj0h1t4"
+    ],
+    [
+      "Custom DocPerm",
+      "c7tu936urv"
+    ],
+    [
+      "Custom DocPerm",
+      "c7u7o2fve4"
+    ],
+    [
+      "Custom DocPerm",
+      "c7u9ulr43p"
+    ],
+    [
+      "Custom DocPerm",
+      "c7uajk5778"
+    ],
+    [
+      "Custom DocPerm",
+      "c7udkv2558"
+    ],
+    [
+      "Custom DocPerm",
+      "c7ujahtfcj"
+    ],
+    [
+      "Custom DocPerm",
+      "c7uoatgmm3"
+    ],
+    [
+      "Custom DocPerm",
+      "c7urk6cmc9"
+    ],
+    [
+      "Custom DocPerm",
+      "c7v5vv85pc"
+    ],
+    [
+      "Custom DocPerm",
+      "c7v6nfvbpq"
+    ],
+    [
+      "Custom DocPerm",
+      "c7v7jlgo5c"
+    ],
+    [
+      "Custom DocPerm",
+      "c7vgoac1om"
+    ],
+    [
+      "Custom DocPerm",
+      "ca1mj21ab1"
+    ],
+    [
+      "Custom DocPerm",
+      "cbq7p6fnbs"
+    ],
+    [
+      "Custom DocPerm",
+      "cl1ec43hh4"
+    ],
+    [
+      "Custom DocPerm",
+      "clc241ittb"
+    ],
+    [
+      "Custom DocPerm",
+      "clc2nc1nl5"
+    ],
+    [
+      "Custom DocPerm",
+      "clc48ojrjc"
+    ],
+    [
+      "Custom DocPerm",
+      "cld0v978c3"
+    ],
+    [
+      "Custom DocPerm",
+      "cld3mripj4"
+    ],
+    [
+      "Custom DocPerm",
+      "cldij1f9tf"
+    ],
+    [
+      "Custom DocPerm",
+      "cldo51tk40"
+    ],
+    [
+      "Custom DocPerm",
+      "d6mqs18gmc"
+    ],
+    [
+      "Custom DocPerm",
+      "d6n6tsc574"
+    ],
+    [
+      "Custom DocPerm",
+      "df6oomuvc3"
+    ],
+    [
+      "Custom DocPerm",
+      "djb80o8nl0"
+    ],
+    [
+      "Custom DocPerm",
+      "dp48glfj21"
+    ],
+    [
+      "Custom DocPerm",
+      "dp4b7rnidb"
+    ],
+    [
+      "Custom DocPerm",
+      "e16mmr6lhu"
+    ],
+    [
+      "Custom DocPerm",
+      "edpe6d8l7l"
+    ],
+    [
+      "Custom DocPerm",
+      "efnjlo66ug"
+    ],
+    [
+      "Custom DocPerm",
+      "ejf5h129v4"
+    ],
+    [
+      "Custom DocPerm",
+      "elhqt8kdct"
+    ],
+    [
+      "Custom DocPerm",
+      "eli1sl7f7o"
+    ],
+    [
+      "Custom DocPerm",
+      "elih0p9msj"
+    ],
+    [
+      "Custom DocPerm",
+      "elis7h2hhm"
+    ],
+    [
+      "Custom DocPerm",
+      "elj1mmuh2i"
+    ],
+    [
+      "Custom DocPerm",
+      "elj4jqkl4q"
+    ],
+    [
+      "Custom DocPerm",
+      "eljidcjpr7"
+    ],
+    [
+      "Custom DocPerm",
+      "eljtoe1svi"
+    ],
+    [
+      "Custom DocPerm",
+      "eo24uu9rpt"
+    ],
+    [
+      "Custom DocPerm",
+      "eo32juu22d"
+    ],
+    [
+      "Custom DocPerm",
+      "eo35f35fg2"
+    ],
+    [
+      "Custom DocPerm",
+      "eo37cfuunb"
+    ],
+    [
+      "Custom DocPerm",
+      "eslpqa294g"
+    ],
+    [
+      "Custom DocPerm",
+      "euajj46tq8"
+    ],
+    [
+      "Custom DocPerm",
+      "eubbb7sgva"
+    ],
+    [
+      "Custom DocPerm",
+      "eublmqfdbl"
+    ],
+    [
+      "Custom DocPerm",
+      "eucgfaiivr"
+    ],
+    [
+      "Custom DocPerm",
+      "g6jdkjmpup"
+    ],
+    [
+      "Custom DocPerm",
+      "gmkfh4oskf"
+    ],
+    [
+      "Custom DocPerm",
+      "gmlictuqcd"
+    ],
+    [
+      "Custom DocPerm",
+      "gmlucuoeps"
+    ],
+    [
+      "Custom DocPerm",
+      "h57obivu80"
+    ],
+    [
+      "Custom DocPerm",
+      "hb53kqshsv"
+    ],
+    [
+      "Custom DocPerm",
+      "hb5m13r1ah"
+    ],
+    [
+      "Custom DocPerm",
+      "hb6121fcif"
+    ],
+    [
+      "Custom DocPerm",
+      "hb659qt3lv"
+    ],
+    [
+      "Custom DocPerm",
+      "hb6eeeolf1"
+    ],
+    [
+      "Custom DocPerm",
+      "hb6pece3c3"
+    ],
+    [
+      "Custom DocPerm",
+      "hb6rvpcv5g"
+    ],
+    [
+      "Custom DocPerm",
+      "hb6ulja502"
+    ],
+    [
+      "Custom DocPerm",
+      "hb7ouf0fd7"
+    ],
+    [
+      "Custom DocPerm",
+      "hm83i6nlfj"
+    ],
+    [
+      "Custom DocPerm",
+      "hm84a9tp4q"
+    ],
+    [
+      "Custom DocPerm",
+      "hm8bcn7o2v"
+    ],
+    [
+      "Custom DocPerm",
+      "hm934a5v2r"
+    ],
+    [
+      "Custom DocPerm",
+      "hm93rfpe8a"
+    ],
+    [
+      "Custom DocPerm",
+      "hm9b3av4qu"
+    ],
+    [
+      "Custom DocPerm",
+      "hm9b84jkjt"
+    ],
+    [
+      "Custom DocPerm",
+      "hm9c3ljdkq"
+    ],
+    [
+      "Custom DocPerm",
+      "hm9ddtv65d"
+    ],
+    [
+      "Custom DocPerm",
+      "hm9khfjgdu"
+    ],
+    [
+      "Custom DocPerm",
+      "hsu5nqvcvt"
+    ],
+    [
+      "Custom DocPerm",
+      "hsv5b2lffl"
+    ],
+    [
+      "Custom DocPerm",
+      "hsvba8gacp"
+    ],
+    [
+      "Custom DocPerm",
+      "hsvlbk4gfi"
+    ],
+    [
+      "Custom DocPerm",
+      "hsvmj89iju"
+    ],
+    [
+      "Custom DocPerm",
+      "hsvs8b9r41"
+    ],
+    [
+      "Custom DocPerm",
+      "ht07lgeurt"
+    ],
+    [
+      "Custom DocPerm",
+      "ht0i6l9cop"
+    ],
+    [
+      "Custom DocPerm",
+      "huutc4ir62"
+    ],
+    [
+      "Custom DocPerm",
+      "i2n5vls9dg"
+    ],
+    [
+      "Custom DocPerm",
+      "ifpbgngggp"
+    ],
+    [
+      "Custom DocPerm",
+      "ifq8jmuuie"
+    ],
+    [
+      "Custom DocPerm",
+      "ifql6bnhc9"
+    ],
+    [
+      "Custom DocPerm",
+      "ifqlv6lhqi"
+    ],
+    [
+      "Custom DocPerm",
+      "ifru4nnuld"
+    ],
+    [
+      "Custom DocPerm",
+      "ifruls6eci"
+    ],
+    [
+      "Custom DocPerm",
+      "ilgmhehuv7"
+    ],
+    [
+      "Custom DocPerm",
+      "ilhk44efiu"
+    ],
+    [
+      "Custom DocPerm",
+      "ilhk4cg929"
+    ],
+    [
+      "Custom DocPerm",
+      "iu6onv1pro"
+    ],
+    [
+      "Custom DocPerm",
+      "j3v3sdamo2"
+    ],
+    [
+      "Custom DocPerm",
+      "j3v9g8jvgm"
+    ],
+    [
+      "Custom DocPerm",
+      "j3vpkdt6al"
+    ],
+    [
+      "Custom DocPerm",
+      "j4002gi736"
+    ],
+    [
+      "Custom DocPerm",
+      "j7vlt15b8a"
+    ],
+    [
+      "Custom DocPerm",
+      "j80tp8o5nn"
+    ],
+    [
+      "Custom DocPerm",
+      "j80vpscpu7"
+    ],
+    [
+      "Custom DocPerm",
+      "jaiop5cfmb"
+    ],
+    [
+      "Custom DocPerm",
+      "jaj8mq7jnp"
+    ],
+    [
+      "Custom DocPerm",
+      "jajnlq0ifb"
+    ],
+    [
+      "Custom DocPerm",
+      "jeq7e347e5"
+    ],
+    [
+      "Custom DocPerm",
+      "jer2r7h2l9"
+    ],
+    [
+      "Custom DocPerm",
+      "jerur5tfk1"
+    ],
+    [
+      "Custom DocPerm",
+      "jsi3cut0ko"
+    ],
+    [
+      "Custom DocPerm",
+      "jsj0oht6vu"
+    ],
+    [
+      "Custom DocPerm",
+      "jsj9polcmi"
+    ],
+    [
+      "Custom DocPerm",
+      "jsjse2sfnn"
+    ],
+    [
+      "Custom DocPerm",
+      "k1k5sh56no"
+    ],
+    [
+      "Custom DocPerm",
+      "k1lh3h4glu"
+    ],
+    [
+      "Custom DocPerm",
+      "k1mu6ame56"
+    ],
+    [
+      "Custom DocPerm",
+      "k1mvj7c2ql"
+    ],
+    [
+      "Custom DocPerm",
+      "k6ksniv63l"
+    ],
+    [
+      "Custom DocPerm",
+      "k6lgoa5iq9"
+    ],
+    [
+      "Custom DocPerm",
+      "k6lmdt95dt"
+    ],
+    [
+      "Custom DocPerm",
+      "k6louor8td"
+    ],
+    [
+      "Custom DocPerm",
+      "kaeudfg8pj"
+    ],
+    [
+      "Custom DocPerm",
+      "kaf4gd9r5d"
+    ],
+    [
+      "Custom DocPerm",
+      "kafn4h3r0c"
+    ],
+    [
+      "Custom DocPerm",
+      "kafu314tpl"
+    ],
+    [
+      "Custom DocPerm",
+      "kbs87uudak"
+    ],
+    [
+      "Custom DocPerm",
+      "kfiqbpi06j"
+    ],
+    [
+      "Custom DocPerm",
+      "kj31e1cn17"
+    ],
+    [
+      "Custom DocPerm",
+      "knma8sl3tq"
+    ],
+    [
+      "Custom DocPerm",
+      "kr6dhvhgp6"
+    ],
+    [
+      "Custom DocPerm",
+      "krtq38dnl7"
+    ],
+    [
+      "Custom DocPerm",
+      "l23mlfqeh5"
+    ],
+    [
+      "Custom DocPerm",
+      "l47niaa9kg"
+    ],
+    [
+      "Custom DocPerm",
+      "l82litmpuf"
+    ],
+    [
+      "Custom DocPerm",
+      "lanh88kjqa"
+    ],
+    [
+      "Custom DocPerm",
+      "laoccon0f1"
+    ],
+    [
+      "Custom DocPerm",
+      "laooh4fu88"
+    ],
+    [
+      "Custom DocPerm",
+      "laopaggls0"
+    ],
+    [
+      "Custom DocPerm",
+      "ljdq5a8qls"
+    ],
+    [
+      "Custom DocPerm",
+      "lmcro07uoc"
+    ],
+    [
+      "Custom DocPerm",
+      "lmd3rlb86i"
+    ],
+    [
+      "Custom DocPerm",
+      "lmdg4mn3uh"
+    ],
+    [
+      "Custom DocPerm",
+      "lme1r8ca3d"
+    ],
+    [
+      "Custom DocPerm",
+      "lme1t7eg84"
+    ],
+    [
+      "Custom DocPerm",
+      "lmea3vg5un"
+    ],
+    [
+      "Custom DocPerm",
+      "lmemj3npq1"
+    ],
+    [
+      "Custom DocPerm",
+      "lmenociot3"
+    ],
+    [
+      "Custom DocPerm",
+      "lq1vcpe9c2"
+    ],
+    [
+      "Custom DocPerm",
+      "lq2rlhnb4r"
+    ],
+    [
+      "Custom DocPerm",
+      "lsfq33nglv"
+    ],
+    [
+      "Custom DocPerm",
+      "lsgsfd6303"
+    ],
+    [
+      "Custom DocPerm",
+      "lsgt35eig1"
+    ],
+    [
+      "Custom DocPerm",
+      "nm025r669a"
+    ],
+    [
+      "Custom DocPerm",
+      "nm12qihipp"
+    ],
+    [
+      "Custom DocPerm",
+      "nm17ihv5ua"
+    ],
+    [
+      "Custom DocPerm",
+      "nm184gk2sj"
+    ],
+    [
+      "Custom DocPerm",
+      "nm1ees0uaa"
+    ],
+    [
+      "Custom DocPerm",
+      "nm1m1kcvdv"
+    ],
+    [
+      "Custom DocPerm",
+      "nm297oun5m"
+    ],
+    [
+      "Custom DocPerm",
+      "nm2nvv07f4"
+    ],
+    [
+      "Custom DocPerm",
+      "nm2qhn00lc"
+    ],
+    [
+      "Custom DocPerm",
+      "otug7regs6"
+    ],
+    [
+      "Custom DocPerm",
+      "p21fjpllo6"
+    ],
+    [
+      "Custom DocPerm",
+      "p2va8g32jd"
+    ],
+    [
+      "Custom DocPerm",
+      "p7nkelaed2"
+    ],
+    [
+      "Custom DocPerm",
+      "pc0gc49c08"
+    ],
+    [
+      "Custom DocPerm",
+      "pdpdim304u"
+    ],
+    [
+      "Custom DocPerm",
+      "pjk2np27nr"
+    ],
+    [
+      "Custom DocPerm",
+      "pk00nfhamf"
+    ],
+    [
+      "Custom DocPerm",
+      "pk0psfsek5"
+    ],
+    [
+      "Custom DocPerm",
+      "pk14v6ojsp"
+    ],
+    [
+      "Custom DocPerm",
+      "pk1cts1d83"
+    ],
+    [
+      "Custom DocPerm",
+      "pk1vttpjn9"
+    ],
+    [
+      "Custom DocPerm",
+      "pqq18uip2k"
+    ],
+    [
+      "Custom DocPerm",
+      "pqqbs89gk5"
+    ],
+    [
+      "Custom DocPerm",
+      "pqqnvnthug"
+    ],
+    [
+      "Custom DocPerm",
+      "pqqr5n0b5v"
+    ],
+    [
+      "Custom DocPerm",
+      "pqrmobf9h2"
+    ],
+    [
+      "Custom DocPerm",
+      "praadb7nk5"
+    ],
+    [
+      "Custom DocPerm",
+      "q07dmoa77n"
+    ],
+    [
+      "Custom DocPerm",
+      "q8ep94fc2n"
+    ],
+    [
+      "Custom DocPerm",
+      "qt41donqfd"
+    ],
+    [
+      "Custom DocPerm",
+      "rtn9370u70"
+    ],
+    [
+      "Custom DocPerm",
+      "rto057ru3d"
+    ],
+    [
+      "Custom DocPerm",
+      "rtofrfmtub"
+    ],
+    [
+      "Custom DocPerm",
+      "rtoq9ul3m3"
+    ],
+    [
+      "Custom DocPerm",
+      "rtpo983oc3"
+    ],
+    [
+      "Custom DocPerm",
+      "rtpt21tbai"
+    ],
+    [
+      "Custom DocPerm",
+      "s3a7hh88uc"
+    ],
+    [
+      "Custom DocPerm",
+      "sge696t6u7"
+    ],
+    [
+      "Custom DocPerm",
+      "sgofi5ffpj"
+    ],
+    [
+      "Custom DocPerm",
+      "spt7pvt3ef"
+    ],
+    [
+      "Custom DocPerm",
+      "su3bj62hlt"
+    ],
+    [
+      "Custom DocPerm",
+      "t65dnm5bql"
+    ],
+    [
+      "Custom DocPerm",
+      "t8dn7afdsn"
+    ],
+    [
+      "Custom DocPerm",
+      "tb4eqoa1ng"
+    ],
+    [
+      "Custom DocPerm",
+      "tia0vgjj5c"
+    ],
+    [
+      "Custom DocPerm",
+      "tl5q71nbp6"
+    ],
+    [
+      "Custom DocPerm",
+      "ttebajq8qt"
+    ],
+    [
+      "Custom DocPerm",
+      "tu8q18r7vc"
+    ],
+    [
+      "Custom DocPerm",
+      "tvq1ru4olg"
+    ],
+    [
+      "Custom Field",
+      "POS Profile-custom_naming_series"
+    ],
+    [
+      "Custom Field",
+      "Payment Entry-custom_column_break_e6q6x"
+    ],
+    [
+      "Custom Field",
+      "Purchase Invoice-custom_cu_number"
+    ],
+    [
+      "Custom Field",
+      "Sales Invoice-custom_additional_info"
+    ],
+    [
+      "Custom Field",
+      "Sales Invoice-custom_cu_reference"
+    ],
+    [
+      "Custom Field",
+      "Sales Invoice-custom_current_balance"
+    ],
+    [
+      "Custom Field",
+      "Supplier-custom_cu_number"
+    ],
+    [
+      "Custom Field",
+      "Supplier-custom_itax_category"
+    ],
+    [
+      "Custom Role",
+      "lqqhtr81n1"
+    ],
+    [
+      "Custom Role",
+      "meqiegpva8"
+    ],
+    [
+      "Desktop Icon",
+      "Accounting"
+    ],
+    [
+      "Desktop Icon",
+      "Accounts Setup"
+    ],
+    [
+      "Desktop Icon",
+      "ERPNext"
+    ],
+    [
+      "Desktop Icon",
+      "Flow"
+    ],
+    [
+      "Desktop Icon",
+      "Framework"
+    ],
+    [
+      "Desktop Icon",
+      "POS Awesome"
+    ],
+    [
+      "Desktop Icon",
+      "People"
+    ],
+    [
+      "Desktop Icon",
+      "Quotations"
+    ],
+    [
+      "Desktop Icon",
+      "Sales Payment Receiver"
+    ],
+    [
+      "Desktop Icon",
+      "Sales Return"
+    ],
+    [
+      "Desktop Icon",
+      "Sales User"
+    ],
+    [
+      "Desktop Icon",
+      "Sales Viewer"
+    ],
+    [
+      "Desktop Icon",
+      "Selling"
+    ],
+    [
+      "Desktop Icon",
+      "Store Keeper"
+    ],
+    [
+      "Desktop Icon",
+      "Welcome Workspace"
+    ],
+    [
+      "DocType",
+      "Expense Invoice"
+    ],
+    [
+      "DocType",
+      "Petty Cash Entry"
+    ],
+    [
+      "DocType",
+      "Petty Cash Entry Item"
+    ],
+    [
+      "Module Def",
+      "Custom Workspaces"
+    ],
+    [
+      "Module Def",
+      "Purchase Invoice"
+    ],
+    [
+      "Module Def",
+      "Quotations"
+    ],
+    [
+      "Module Def",
+      "Sales Return"
+    ],
+    [
+      "Module Def",
+      "Sales User"
+    ],
+    [
+      "Module Def",
+      "Sales Viewer"
+    ],
+    [
+      "Module Def",
+      "Store Keeper"
+    ],
+    [
+      "Print Format",
+      "Petty Cash Entry Voucher"
+    ],
+    [
+      "Property Setter",
+      "Customer-naming_series-hidden"
+    ],
+    [
+      "Property Setter",
+      "Customer-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "Customer-naming_series-reqd"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note Item-barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note Item-discount_and_margin-hidden"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note Item-target_warehouse-hidden"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note-base_rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note-base_rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note-disable_rounded_total-default"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note-in_words-hidden"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note-in_words-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note-main-default_print_format"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note-rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note-rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note-sales_team_section_break-hidden"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note-scan_barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note-section_break1-hidden"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note-tax_id-hidden"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note-tax_id-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Delivery Note-utm_analytics_section-hidden"
+    ],
+    [
+      "Property Setter",
+      "Employee-attendance_and_leave_details-label"
+    ],
+    [
+      "Property Setter",
+      "Employee-basic_details_tab-label"
+    ],
+    [
+      "Property Setter",
+      "Employee-contact_details-label"
+    ],
+    [
+      "Property Setter",
+      "Employee-employee_number-hidden"
+    ],
+    [
+      "Property Setter",
+      "Employee-employee_number-reqd"
+    ],
+    [
+      "Property Setter",
+      "Employee-employment_details-collapsible"
+    ],
+    [
+      "Property Setter",
+      "Employee-employment_details-fieldtype"
+    ],
+    [
+      "Property Setter",
+      "Employee-main-field_order"
+    ],
+    [
+      "Property Setter",
+      "Employee-naming_series-hidden"
+    ],
+    [
+      "Property Setter",
+      "Employee-naming_series-reqd"
+    ],
+    [
+      "Property Setter",
+      "Employee-personal_details-collapsible"
+    ],
+    [
+      "Property Setter",
+      "Employee-personal_details-fieldtype"
+    ],
+    [
+      "Property Setter",
+      "Employee-profile_tab-collapsible"
+    ],
+    [
+      "Property Setter",
+      "Employee-profile_tab-fieldtype"
+    ],
+    [
+      "Property Setter",
+      "Employee-profile_tab-label"
+    ],
+    [
+      "Property Setter",
+      "Employee-salary_information-label"
+    ],
+    [
+      "Property Setter",
+      "Item-item_code-hidden"
+    ],
+    [
+      "Property Setter",
+      "Item-item_code-reqd"
+    ],
+    [
+      "Property Setter",
+      "Item-naming_series-hidden"
+    ],
+    [
+      "Property Setter",
+      "Item-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "Item-naming_series-reqd"
+    ],
+    [
+      "Property Setter",
+      "Journal Entry-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "Lead-utm_analytics_section-hidden"
+    ],
+    [
+      "Property Setter",
+      "Material Request-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "Material Request-scan_barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Opportunity-utm_analytics_section-hidden"
+    ],
+    [
+      "Property Setter",
+      "POS Invoice Item-barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "POS Invoice Item-discount_and_margin-hidden"
+    ],
+    [
+      "Property Setter",
+      "POS Invoice-main-default_print_format"
+    ],
+    [
+      "Property Setter",
+      "POS Invoice-naming_series-default"
+    ],
+    [
+      "Property Setter",
+      "POS Invoice-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "POS Invoice-sales_team_section_break-hidden"
+    ],
+    [
+      "Property Setter",
+      "POS Invoice-scan_barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "POS Invoice-section_break2-hidden"
+    ],
+    [
+      "Property Setter",
+      "POS Invoice-tax_id-hidden"
+    ],
+    [
+      "Property Setter",
+      "POS Invoice-tax_id-print_hide"
+    ],
+    [
+      "Property Setter",
+      "POS Invoice-utm_analytics_section-hidden"
+    ],
+    [
+      "Property Setter",
+      "POS Profile-main-field_order"
+    ],
+    [
+      "Property Setter",
+      "POS Profile-utm_analytics_section-hidden"
+    ],
+    [
+      "Property Setter",
+      "Packed Item-rate-read_only"
+    ],
+    [
+      "Property Setter",
+      "Payment Entry-clearance_date-hidden"
+    ],
+    [
+      "Property Setter",
+      "Payment Entry-main-field_order"
+    ],
+    [
+      "Property Setter",
+      "Payment Entry-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "Pick List-scan_barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice Item-from_warehouse-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice Item-warehouse-columns"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice Item-warehouse_section-columns"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-base_rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-base_rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-bill_date-reqd"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-bill_no-reqd"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-disable_rounded_total-default"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-in_words-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-in_words-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-main-default_print_format"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-main-field_order"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-naming_series-default"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-scan_barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-set_from_warehouse-default"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-set_warehouse-default"
+    ],
+    [
+      "Property Setter",
+      "Purchase Invoice-update_stock-default"
+    ],
+    [
+      "Property Setter",
+      "Purchase Order-base_rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Order-base_rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Purchase Order-disable_rounded_total-default"
+    ],
+    [
+      "Property Setter",
+      "Purchase Order-in_words-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Order-in_words-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Purchase Order-main-default_print_format"
+    ],
+    [
+      "Property Setter",
+      "Purchase Order-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "Purchase Order-rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Order-rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Purchase Order-scan_barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Receipt Item-barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Receipt Item-from_warehouse-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Receipt-base_rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Receipt-base_rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Purchase Receipt-disable_rounded_total-default"
+    ],
+    [
+      "Property Setter",
+      "Purchase Receipt-in_words-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Receipt-in_words-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Purchase Receipt-naming_series-default"
+    ],
+    [
+      "Property Setter",
+      "Purchase Receipt-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "Purchase Receipt-provisional_expense_account-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Receipt-rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Purchase Receipt-rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Purchase Receipt-scan_barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Quotation Item-discount_and_margin-hidden"
+    ],
+    [
+      "Property Setter",
+      "Quotation-base_rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Quotation-base_rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Quotation-disable_rounded_total-default"
+    ],
+    [
+      "Property Setter",
+      "Quotation-in_words-hidden"
+    ],
+    [
+      "Property Setter",
+      "Quotation-in_words-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Quotation-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "Quotation-rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Quotation-rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Quotation-scan_barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Quotation-utm_analytics_section-hidden"
+    ],
+    [
+      "Property Setter",
+      "Salary Slip-rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Salary Slip-rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice Item-barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice Item-discount_account-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice Item-discount_account-mandatory_depends_on"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice Item-discount_and_margin-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice Item-target_warehouse-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-additional_discount_account-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-additional_discount_account-mandatory_depends_on"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-additional_discount_section-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-base_rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-base_rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-commission_section-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-disable_rounded_total-default"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-in_words-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-in_words-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-main-default_print_format"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-main-field_order"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-naming_series-default"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-sales_team_section-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-scan_barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-tax_id-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-tax_id-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-update_stock-default"
+    ],
+    [
+      "Property Setter",
+      "Sales Invoice-utm_analytics_section-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Order Item-discount_and_margin-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-additional_discount_section-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-base_rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-base_rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-disable_rounded_total-default"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-in_words-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-in_words-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-main-default_print_format"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-naming_series-default"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-sales_team_section_break-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-scan_barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-section_break1-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-tax_id-hidden"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-tax_id-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Sales Order-utm_analytics_section-hidden"
+    ],
+    [
+      "Property Setter",
+      "Serial and Batch Bundle-naming_series-default"
+    ],
+    [
+      "Property Setter",
+      "Serial and Batch Bundle-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "Stock Entry Detail-barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Stock Entry-naming_series-default"
+    ],
+    [
+      "Property Setter",
+      "Stock Entry-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "Stock Entry-scan_barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Stock Reconciliation Item-barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Stock Reconciliation-scan_barcode-hidden"
+    ],
+    [
+      "Property Setter",
+      "Supplier Quotation-base_rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Supplier Quotation-base_rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Supplier Quotation-disable_rounded_total-default"
+    ],
+    [
+      "Property Setter",
+      "Supplier Quotation-in_words-hidden"
+    ],
+    [
+      "Property Setter",
+      "Supplier Quotation-in_words-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Supplier Quotation-rounded_total-hidden"
+    ],
+    [
+      "Property Setter",
+      "Supplier Quotation-rounded_total-print_hide"
+    ],
+    [
+      "Property Setter",
+      "Supplier-naming_series-hidden"
+    ],
+    [
+      "Property Setter",
+      "Supplier-naming_series-options"
+    ],
+    [
+      "Property Setter",
+      "Supplier-naming_series-reqd"
+    ],
+    [
+      "Property Setter",
+      "UOM-symbol-in_list_view"
+    ],
+    [
+      "Property Setter",
+      "UOM-uom_name-in_list_view"
+    ],
+    [
+      "Report",
+      "Z REPORT"
+    ],
+    [
+      "Role",
+      "Flow User"
+    ],
+    [
+      "Role",
+      "Purchase User - Draft Only"
+    ],
+    [
+      "Role",
+      "Quotation User"
+    ],
+    [
+      "Role",
+      "Sales - Invoice Only"
+    ],
+    [
+      "Role",
+      "Sales - POS Awesome Only"
+    ],
+    [
+      "Role",
+      "Sales Payment Receiver"
+    ],
+    [
+      "Role",
+      "Sales Return User"
+    ],
+    [
+      "Role",
+      "Sales Viewer"
+    ],
+    [
+      "Role",
+      "Store Keeper"
+    ],
+    [
+      "Role",
+      "Studio User"
+    ],
+    [
+      "Server Script",
+      "Cash Drawer Shabbir - MS Restriction for Journal Entry"
+    ],
+    [
+      "Server Script",
+      "Cash Drawer Shabbir - MS Restriction for Payment Entry"
+    ],
+    [
+      "Server Script",
+      "Clear Journal Entry Reference When Amending"
+    ],
+    [
+      "Server Script",
+      "Drawings Account Restriction o Payment Entry"
+    ],
+    [
+      "Server Script",
+      "Drawings Account Restriction on Journal Entry"
+    ],
+    [
+      "Server Script",
+      "Petty Cash Entry Cancellation of JE before PCE"
+    ],
+    [
+      "Server Script",
+      "Petty Cash Entry to JE"
+    ],
+    [
+      "Server Script",
+      "Purchase Invoice - Validate CU Reference"
+    ],
+    [
+      "Server Script",
+      "Sales Invoice - Validate CU Reference"
+    ],
+    [
+      "Server Script",
+      "Sales Return User - Allow Save"
+    ],
+    [
+      "Server Script",
+      "Sales Return User - Allow Submit"
+    ],
+    [
+      "Workspace",
+      "Custom Workspaces"
+    ],
+    [
+      "Workspace",
+      "Flow"
+    ],
+    [
+      "Workspace",
+      "Home"
+    ],
+    [
+      "Workspace",
+      "Invoicing"
+    ],
+    [
+      "Workspace",
+      "Quotations"
+    ],
+    [
+      "Workspace",
+      "Sales Payment Receiver"
+    ],
+    [
+      "Workspace",
+      "Sales Return"
+    ],
+    [
+      "Workspace",
+      "Sales User"
+    ],
+    [
+      "Workspace",
+      "Sales Viewer"
+    ],
+    [
+      "Workspace",
+      "Selling"
+    ],
+    [
+      "Workspace",
+      "Store Keeper"
+    ],
+    [
+      "Workspace Sidebar",
+      "POS Awesome"
+    ],
+    [
+      "Workspace Sidebar",
+      "People"
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "add_total_row": 0,
+    "add_translate_data": 0,
+    "columns": [],
+    "disable_prepared_report_automation": 0,
+    "disabled": 0,
+    "doctype": "Report",
+    "doctype_to_sync": [],
+    "filters": [],
+    "is_standard": "No",
+    "json": "{\"filters\":[],\"fields\":[[\"name\",\"Sales Invoice\"],[\"docstatus\",\"Sales Invoice\"],[\"customer_name\",\"Sales Invoice\"],[\"company\",\"Sales Invoice\"],[\"customer\",\"Sales Invoice\"],[\"custom_cu_reference\",\"Sales Invoice\"],[\"posa_cashier\",\"Sales Invoice\"],[\"currency\",\"Sales Invoice\"],[\"base_grand_total\",\"Sales Invoice\"]],\"order_by\":\"`tabSales Invoice`.`creation` desc\",\"add_totals_row\":true,\"page_length\":20,\"column_widths\":{\"name\":120,\"customer_name\":120,\"company\":120,\"customer\":120,\"custom_cu_reference\":120,\"posa_cashier\":120,\"currency\":120,\"base_grand_total\":120},\"group_by\":null}",
+    "letter_head": "Company Letterhead - Grey",
+    "module": "Accounts",
+    "name": "Z REPORT",
+    "prepared_report": 0,
+    "ref_doctype": "Sales Invoice",
+    "report_name": "Z REPORT",
+    "report_type": "Report Builder",
+    "roles": [
+      {
+        "role": "Accounts User"
+      },
+      {
+        "role": "Accounts Manager"
+      },
+      {
+        "role": "Employee Self Service"
+      },
+      {
+        "role": "Sales - POS Awesome Only"
+      },
+      {
+        "role": "Sales - Invoice Only"
+      },
+      {
+        "role": "Sales Viewer"
+      }
+    ],
+    "snapshot_report": 0,
+    "timeout": 0
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "doctype": "Custom Role",
+    "name": "lqqhtr81n1",
+    "ref_doctype": "Sales Invoice",
+    "report": "Z REPORT",
+    "roles": [
+      {
+        "role": "Accounts User"
+      },
+      {
+        "role": "Accounts Manager"
+      },
+      {
+        "role": "Employee Self Service"
+      },
+      {
+        "role": "Sales Viewer"
+      }
+    ]
+  },
+  {
+    "doctype": "Custom Role",
+    "name": "meqiegpva8",
+    "ref_doctype": "GL Entry",
+    "report": "General Ledger",
+    "roles": [
+      {
+        "role": "Accounts User"
+      },
+      {
+        "role": "Accounts Manager"
+      },
+      {
+        "role": "Auditor"
+      },
+      {
+        "role": "Sales Viewer"
+      }
+    ]
+  }
+]

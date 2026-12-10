@@ -1,0 +1,99 @@
+[
+  {
+    "desk_access": 1,
+    "disabled": 0,
+    "doctype": "Role",
+    "is_custom": 0,
+    "name": "Flow User",
+    "role_name": "Flow User",
+    "two_factor_auth": 0
+  },
+  {
+    "desk_access": 1,
+    "disabled": 0,
+    "doctype": "Role",
+    "is_custom": 0,
+    "name": "Purchase User - Draft Only",
+    "role_name": "Purchase User - Draft Only",
+    "two_factor_auth": 0
+  },
+  {
+    "desk_access": 1,
+    "disabled": 0,
+    "doctype": "Role",
+    "home_page": "/desk",
+    "is_custom": 0,
+    "name": "Quotation User",
+    "role_name": "Quotation User",
+    "two_factor_auth": 0
+  },
+  {
+    "desk_access": 1,
+    "disabled": 0,
+    "doctype": "Role",
+    "home_page": "/desk",
+    "is_custom": 0,
+    "name": "Sales - Invoice Only",
+    "role_name": "Sales - Invoice Only",
+    "two_factor_auth": 0
+  },
+  {
+    "desk_access": 1,
+    "disabled": 0,
+    "doctype": "Role",
+    "is_custom": 0,
+    "name": "Sales - POS Awesome Only",
+    "role_name": "Sales - POS Awesome Only",
+    "two_factor_auth": 0
+  },
+  {
+    "desk_access": 1,
+    "disabled": 0,
+    "doctype": "Role",
+    "home_page": "/desk",
+    "is_custom": 0,
+    "name": "Sales Payment Receiver",
+    "restrict_to_domain": "",
+    "role_name": "Sales Payment Receiver",
+    "two_factor_auth": 0
+  },
+  {
+    "desk_access": 1,
+    "disabled": 0,
+    "doctype": "Role",
+    "home_page": "/desk",
+    "is_custom": 0,
+    "name": "Sales Return User",
+    "role_name": "Sales Return User",
+    "two_factor_auth": 0
+  },
+  {
+    "desk_access": 1,
+    "disabled": 0,
+    "doctype": "Role",
+    "home_page": "/desk",
+    "is_custom": 0,
+    "name": "Sales Viewer",
+    "role_name": "Sales Viewer",
+    "two_factor_auth": 0
+  },
+  {
+    "desk_access": 1,
+    "disabled": 0,
+    "doctype": "Role",
+    "home_page": "/desk",
+    "is_custom": 0,
+    "name": "Store Keeper",
+    "role_name": "Store Keeper",
+    "two_factor_auth": 0
+  },
+  {
+    "desk_access": 1,
+    "disabled": 0,
+    "doctype": "Role",
+    "is_custom": 0,
+    "name": "Studio User",
+    "role_name": "Studio User",
+    "two_factor_auth": 0
+  }
+]

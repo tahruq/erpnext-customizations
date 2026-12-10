@@ -1,10 +1,24 @@
 # ERPNext Customizations
 
-This repository contains the Frappe app and packaging tool. It currently has no approved production fixtures. The install hook blocks a package with no approved records.
+This Frappe v16 app packages configuration extracted from the production ERPNext site using a read-only database transaction. The captured metadata was reviewed against tracked JSON from the six deployed apps. The reference check used app source and fixtures. A newly provisioned Bench comparison and live installation are pending.
 
-## Capture and review
+## Included configuration
 
-Use the pinned app versions from `builds.json`. Use the POS Awesome fork commit listed there for the clean reference build. Its CU Reference fields and frontend changes already ship in POS Awesome.
+- Expense Invoice, Petty Cash Entry, and Petty Cash Entry Item, including their schema and permissions.
+- Seven custom modules, ten role definitions, two report permission records, and 820 custom permission rows across 109 DocTypes. Each listed DocType has its complete production override set.
+- Eight custom fields and 184 property setters. The Sales Invoice CU Reference fixture preserves the site-specific field options over the POS fork's base definition.
+- Seven site-created workspaces, four workspace overlays, two sidebars, and fifteen Desk icons. The old Sales User - Invoice Only icon points at a missing sidebar on the source site. The Sales User workspace and its role remain included.
+- Z REPORT, Petty Cash Entry Voucher, three client scripts, and eleven document-event server scripts.
+
+The bundle contains configuration and application source. User assignments, transaction records, raw exports, and attachments are outside the package. Recreate production-specific company, warehouse, and account references in the destination setup or adapt the corresponding defaults and scripts. Review any print template or Desk configuration that points to site files before using it on another site.
+
+## Installation
+
+Use the pinned app revisions from `builds.json`. Install the required apps and complete the ERPNext setup on an isolated site first. Use POS Awesome fork commit `4513186` for its committed CU Reference frontend and schema changes. The install hook requires Server Scripts to be enabled on the target Bench because the package contains active business rules. The app re-applies the packaged custom permission sets during migration, so use it on a fresh site or a site whose permission configuration it is meant to manage.
+
+After the dependencies have been installed and configured, add this repository to the target Bench and install `erpnext_customizations` with Bench. Validate workspace routes and role access, purchase and sales CU validation, and the Petty Cash save, submit, cancel, and print flow before deployment.
+
+## Recapture and review
 
 Run the capture with the Bench's Python environment and keep the output in a private working directory. The app source may be outside the Bench. Capture reads customization metadata and performs no app installation. Run the same command against a clean reference Bench when available.
 
@@ -24,9 +38,5 @@ python -m erpnext_customizations.configuration .private/production.json .private
 
 The selection is a JSON array of objects with `doctype` and `name` keys. Review additions and edits together with their linked records before approving them. Baseline-only entries are reported for review. The generated app never deletes them.
 
-Start with Petty Cash Entry, Petty Cash Entry Item, Expense Invoice, and the intended Desk workspaces. Check shared standard reports and pages for code changes. Custom Desk Pages require manual handling in app source. Validate role and workspace visibility, account mappings, print assets, and the exact behavior and enablement of the scripts. Choose one owner for each CU Reference field and check production-specific edits before deciding whether to include them.
-
-## Installation
-
-After a reviewed bundle has been generated, add that source to the target Bench and install `erpnext_customizations` on a disposable site with its required apps installed. Runtime installation and permissions still need verification on a fresh site. Server Script fixtures require the site or bench to support Server Scripts.
+Custom Desk Pages require manual handling in app source. When selecting custom permissions, include every row for each selected DocType. The generator rejects partial sets because Frappe replaces the corresponding custom permission table on migration.
 

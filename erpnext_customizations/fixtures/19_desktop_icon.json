@@ -1,0 +1,236 @@
+[
+  {
+    "app": "erpnext",
+    "doctype": "Desktop Icon",
+    "hidden": 0,
+    "icon": "accounting",
+    "icon_type": "Folder",
+    "label": "Accounting",
+    "link_to": "",
+    "link_type": "Workspace Sidebar",
+    "name": "Accounting",
+    "parent_icon": "",
+    "restrict_removal": 0,
+    "roles": [
+      {
+        "role": "System Manager"
+      }
+    ],
+    "standard": 1
+  },
+  {
+    "app": "erpnext",
+    "bg_color": "blue",
+    "doctype": "Desktop Icon",
+    "hidden": 0,
+    "icon_type": "Link",
+    "label": "Accounts Setup",
+    "link_to": "Accounts Setup",
+    "link_type": "Workspace Sidebar",
+    "name": "Accounts Setup",
+    "parent_icon": "Accounting",
+    "restrict_removal": 0,
+    "roles": [
+      {
+        "role": "System Manager"
+      }
+    ],
+    "standard": 1
+  },
+  {
+    "app": "erpnext",
+    "doctype": "Desktop Icon",
+    "hidden": 1,
+    "icon_type": "App",
+    "label": "ERPNext",
+    "link": "/app/home",
+    "link_type": "External",
+    "logo_url": "/assets/erpnext/images/erpnext-logo.svg",
+    "name": "ERPNext",
+    "restrict_removal": 0,
+    "roles": [],
+    "standard": 1
+  },
+  {
+    "app": "frappe",
+    "bg_color": "gray",
+    "doctype": "Desktop Icon",
+    "hidden": 0,
+    "icon": "integration",
+    "icon_type": "Link",
+    "label": "Flow",
+    "link_to": "Flow",
+    "link_type": "Workspace Sidebar",
+    "name": "Flow",
+    "parent_icon": "Framework",
+    "restrict_removal": 0,
+    "roles": [],
+    "standard": 0
+  },
+  {
+    "app": "frappe",
+    "doctype": "Desktop Icon",
+    "hidden": 0,
+    "icon_type": "App",
+    "label": "Framework",
+    "link": "/desk/build",
+    "link_type": "External",
+    "logo_url": "/assets/frappe/images/frappe-framework-logo.svg",
+    "name": "Framework",
+    "restrict_removal": 0,
+    "roles": [
+      {
+        "role": "System Manager"
+      }
+    ],
+    "standard": 1
+  },
+  {
+    "bg_color": "gray",
+    "doctype": "Desktop Icon",
+    "hidden": 0,
+    "icon": "retail",
+    "icon_type": "Link",
+    "label": "POS Awesome",
+    "link_to": "POS Awesome",
+    "link_type": "Workspace Sidebar",
+    "name": "POS Awesome",
+    "restrict_removal": 0,
+    "roles": [],
+    "standard": 0
+  },
+  {
+    "app": "hrms",
+    "bg_color": "gray",
+    "doctype": "Desktop Icon",
+    "hidden": 0,
+    "icon": "hr",
+    "icon_type": "Link",
+    "label": "People",
+    "link_to": "People",
+    "link_type": "Workspace Sidebar",
+    "name": "People",
+    "parent_icon": "Frappe HR",
+    "restrict_removal": 0,
+    "roles": [],
+    "standard": 0
+  },
+  {
+    "bg_color": "gray",
+    "doctype": "Desktop Icon",
+    "hidden": 0,
+    "icon_type": "Link",
+    "label": "Quotations",
+    "link_to": "Quotations",
+    "link_type": "Workspace Sidebar",
+    "name": "Quotations",
+    "restrict_removal": 0,
+    "roles": [],
+    "standard": 0
+  },
+  {
+    "bg_color": "gray",
+    "doctype": "Desktop Icon",
+    "hidden": 0,
+    "icon_type": "Link",
+    "label": "Sales Payment Receiver",
+    "link_to": "Sales Payment Receiver",
+    "link_type": "Workspace Sidebar",
+    "name": "Sales Payment Receiver",
+    "restrict_removal": 0,
+    "roles": [],
+    "standard": 0
+  },
+  {
+    "app": "erpnext",
+    "bg_color": "gray",
+    "doctype": "Desktop Icon",
+    "hidden": 0,
+    "icon": "grid",
+    "icon_type": "Link",
+    "label": "Sales Return",
+    "link_to": "Sales Return",
+    "link_type": "Workspace Sidebar",
+    "name": "Sales Return",
+    "parent_icon": "ERPNext",
+    "restrict_removal": 0,
+    "roles": [],
+    "standard": 0
+  },
+  {
+    "bg_color": "gray",
+    "doctype": "Desktop Icon",
+    "hidden": 0,
+    "icon_type": "Link",
+    "label": "Sales User",
+    "link_to": "Sales User",
+    "link_type": "Workspace Sidebar",
+    "name": "Sales User",
+    "restrict_removal": 0,
+    "roles": [],
+    "standard": 0
+  },
+  {
+    "bg_color": "gray",
+    "doctype": "Desktop Icon",
+    "hidden": 0,
+    "icon_type": "Link",
+    "label": "Sales Viewer",
+    "link_to": "Sales Viewer",
+    "link_type": "Workspace Sidebar",
+    "name": "Sales Viewer",
+    "restrict_removal": 0,
+    "roles": [],
+    "standard": 0
+  },
+  {
+    "app": "erpnext",
+    "doctype": "Desktop Icon",
+    "hidden": 0,
+    "icon": "sell",
+    "icon_type": "Link",
+    "label": "Selling",
+    "link_to": "Selling",
+    "link_type": "Workspace Sidebar",
+    "name": "Selling",
+    "parent_icon": "ERPNext",
+    "restrict_removal": 0,
+    "roles": [
+      {
+        "role": "System Manager"
+      }
+    ],
+    "standard": 1
+  },
+  {
+    "app": "erpnext",
+    "bg_color": "gray",
+    "doctype": "Desktop Icon",
+    "hidden": 0,
+    "icon_type": "Link",
+    "label": "Store Keeper",
+    "link_to": "Store Keeper",
+    "link_type": "Workspace Sidebar",
+    "name": "Store Keeper",
+    "parent_icon": "ERPNext",
+    "restrict_removal": 0,
+    "roles": [],
+    "standard": 0
+  },
+  {
+    "app": "frappe",
+    "bg_color": "gray",
+    "doctype": "Desktop Icon",
+    "hidden": 0,
+    "icon": "sparkles",
+    "icon_type": "Link",
+    "label": "Welcome Workspace",
+    "link_to": "Welcome Workspace",
+    "link_type": "Workspace Sidebar",
+    "name": "Welcome Workspace",
+    "parent_icon": "Framework",
+    "restrict_removal": 0,
+    "roles": [],
+    "standard": 0
+  }
+]
