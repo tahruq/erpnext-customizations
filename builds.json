@@ -1,0 +1,51 @@
+{
+  "production": [
+    {
+      "app": "frappe",
+      "version": "16.63.1",
+      "branch": "version-16",
+      "repository": "https://github.com/frappe/frappe",
+      "commit": "042b58972f7c9292cbf629e4fbac336d29391195"
+    },
+    {
+      "app": "erpnext",
+      "version": "16.62.0",
+      "branch": "version-16",
+      "repository": "https://github.com/frappe/erpnext",
+      "commit": "356aaf8af61363b942592f34b96c4fd29de466d9"
+    },
+    {
+      "app": "hrms",
+      "version": "16.60.2",
+      "branch": "version-16",
+      "repository": "https://github.com/frappe/hrms",
+      "commit": "81ab63c79fcbc8e0129dd24b9d25c75d9302bafd"
+    },
+    {
+      "app": "payments",
+      "version": "16.0.2",
+      "branch": "version-16",
+      "repository": "https://github.com/frappe/payments",
+      "commit": "b51f7a9887e1182d114598f0b8ab3ff06150ca0e"
+    },
+    {
+      "app": "posawesome",
+      "version": "15.36.0",
+      "branch": "develop",
+      "repository": "https://github.com/defendicon/POS-Awesome-V15",
+      "commit": "caba6f842d0fda911625bdcc04976e642212fe00"
+    },
+    {
+      "app": "supplier_invoice_types",
+      "version": "1.2.2",
+      "branch": "main",
+      "repository": "https://github.com/tahruq/supplier_invoice_types",
+      "commit": "60f757186b5c346ff946ba9185faf5d5ffb64dd6"
+    }
+  ],
+  "posawesome_reference": {
+    "repository": "https://github.com/shabbirdurbar/POS-Awesome",
+    "commit": "45131867725e34b654732259cb181b973d8c5245"
+  }
+}
+

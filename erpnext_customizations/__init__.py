@@ -1,0 +1,2 @@
+"""Site-specific ERPNext configuration."""
+
